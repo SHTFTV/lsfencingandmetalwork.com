@@ -2,6 +2,62 @@ import type { BlogPost } from "../blog";
 
 export const planningPosts: BlogPost[] = [
 {
+  "slug": "heavy-chain-link-security-fence-posts",
+  "title": "Why a heavy chain-link security fence starts with the posts",
+  "description": "Compare chain-link mesh, terminal posts, gate supports and wind exposure before pricing a commercial security fence in the Fraser Valley.",
+  "date": "2026-11-24",
+  "readMinutes": 3,
+  "tags": [
+    "Chain link",
+    "Security fencing",
+    "Commercial"
+  ],
+  "ogImage": "/gallery/8ft-galv-commercial-security.jpeg",
+  "ogImageCaption": "Galvanized commercial security fence from the LS Fencing project gallery.",
+  "body": [
+    {
+      "type": "p",
+      "text": "Walk a commercial yard fence and the mesh looks the same from one end to the other. The posts do different jobs. Line posts support the run. At ends and corners, terminal posts also take the pull of the tensioned fabric. A gate adds loads of its own and needs to stay aligned through daily use."
+    },
+    {
+      "type": "h2",
+      "text": "Read the framework as well as the fabric"
+    },
+    {
+      "type": "p",
+      "text": "Ask what steel framework supports the mesh and which posts are specified at corners, ends and gates. A wide delivery entrance presents a different load and access problem from a straight run beside the yard. Compare the sections, footings, gate hardware and tie-in details in each proposal."
+    },
+    {
+      "type": "h2",
+      "text": "Plan for signs and screening from the start"
+    },
+    {
+      "type": "p",
+      "text": "An open chain-link fence can catch more wind after privacy slats, screening or signs are installed. Include planned add-ons in the scope. They can change the framework, fittings, spacing or footing requirements. Have the site conditions assessed before settling on a specification."
+    },
+    {
+      "type": "h2",
+      "text": "Send a layout the installer can price"
+    },
+    {
+      "type": "p",
+      "text": "For a Fraser Valley yard, send the site location, perimeter sketch, vehicle and pedestrian openings, approximate height, ground conditions and screening plans. Mark where the new run meets existing fencing and describe how deliveries use the entrance."
+    }
+  ],
+  "internalLinks": [
+    {
+      "to": "/chain-link-fencing",
+      "label": "LS commercial and residential chain-link fencing"
+    }
+  ],
+  "externalLinks": [
+    {
+      "to": "https://chainlinkinfo.org/wp-content/uploads/2019/07/9.17.18-version-finalCLFMI-security-chain-link-spec.-32-31-13.53.pdf",
+      "label": "Chain Link Fence Manufacturers Institute security fence specification"
+    }
+  ]
+},
+{
   "slug": "abbotsford-chain-link-fence-repairs",
   "title": "Chain-link fence repairs in Abbotsford: one damaged bay or a longer run?",
   "description": "How to describe bent mesh, a bowed rail or a shifted gate post so your Abbotsford repair quote covers the right length of fence.",
