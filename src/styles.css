@@ -138,19 +138,19 @@
 }
 
 
-/* Existing official logo: decorative home-hero watermark only. */
-.ls-hero-watermark {
-  display: none;
-  position: absolute;
-  top: 4rem;
-  right: 16rem;
-  width: min(30vw, 24rem);
-  height: auto;
-  opacity: 0.09;
-  pointer-events: none;
-  user-select: none;
+.ls-hero-fence-photo {
+  animation: ls-hero-reveal-logo 450ms ease-out 3.5s forwards;
 }
 
-@media (min-width: 1280px) {
-  .ls-hero-watermark { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .ls-hero-fence-photo {
+    animation-duration: 0s;
+  }
+}
+
+@keyframes ls-hero-reveal-logo {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
 }

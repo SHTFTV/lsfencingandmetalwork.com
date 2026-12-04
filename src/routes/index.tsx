@@ -23,6 +23,8 @@ import weldingImg from "@/assets/gallery/shop-welding-kubota-fabrication.jpg";
 import excavationImg from "@/assets/gallery/kubota-kx033-excavator-post-line.jpg";
 import snowImg from "@/assets/gallery/ls-fencing-truck-skidsteer.jpeg";
 
+const heroFencePhoto = "/project-photos/abbotsford-black-chain-link-share.jpg";
+
 type Feature = {
   to: string;
   src: string;
@@ -170,7 +172,7 @@ export const Route = createFileRoute("/")({
     ],
     links: [
       { rel: "canonical", href: absoluteUrl("/") },
-      { rel: "preload", as: "image", href: FEATURES[0].src, fetchpriority: "high" },
+      { rel: "preload", as: "image", href: heroFencePhoto, fetchpriority: "high" },
     ],
     scripts: [
       localBusinessScript(),
@@ -220,40 +222,50 @@ function Home() {
     <PageShell>
       {/* Hero */}
       <section className="relative border-b border-border grid-lines overflow-hidden">
-        <img
-          src={officialLogo}
-          alt=""
-          aria-hidden="true"
-          draggable={false}
-          width={512}
-          height={512}
-          decoding="async"
-          className="ls-hero-watermark"
-        />
-        <div className="container-industrial py-20 md:py-32 relative">
-          <div className="text-xs uppercase tracking-[0.3em] text-primary mb-5">
-            Fraser Valley · Lower Mainland · Since 2011
-          </div>
-          <h1 className="font-display text-5xl md:text-7xl uppercase max-w-5xl leading-[0.95]">
-            <span
-              key={idx}
-              className="block text-primary animate-in fade-in slide-in-from-bottom-2 duration-500"
-            >
-              {rotating[idx]}
-            </span>
-            <span className="block">built to last.</span>
-          </h1>
-
-          <p className="mt-6 max-w-2xl text-lg text-muted-foreground">
-            Commercial, industrial and strata fencing, gates and metal work across the Fraser Valley and Lower Mainland. Residential projects welcome too.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a href={SITE.phoneHref} className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3.5 uppercase text-sm font-semibold tracking-wide rounded-sm shadow-[var(--shadow-weld)]">
-              <Phone className="h-4 w-4" /> {SITE.phone}
-            </a>
-            <Link to="/contact" className="inline-flex items-center gap-2 border border-border px-6 py-3.5 uppercase text-sm font-semibold tracking-wide rounded-sm hover:bg-accent">
-              Request a Quote <ArrowRight className="h-4 w-4" />
-            </Link>
+        <div className="container-industrial py-10 md:py-16 lg:py-24 relative">
+          <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,24rem)] lg:gap-12">
+            <div className="relative isolate grid aspect-video w-full max-w-lg place-items-center overflow-hidden rounded-sm border border-border bg-card lg:col-start-2 lg:row-start-1">
+              <img
+                src={officialLogo}
+                alt=""
+                width={512}
+                height={512}
+                className="h-[72%] w-auto max-w-[60%] object-contain"
+              />
+              <img
+                src={heroFencePhoto}
+                alt="Six-foot black chain-link fence with privacy slats installed by LS Fencing in Abbotsford"
+                width={1200}
+                height={630}
+                fetchPriority="high"
+                className="ls-hero-fence-photo absolute inset-0 h-full w-full object-cover"
+              />
+            </div>
+            <div className="lg:col-start-1 lg:row-start-1">
+              <div className="text-xs uppercase tracking-[0.3em] text-primary mb-5">
+                Fraser Valley · Lower Mainland · Since 2011
+              </div>
+              <h1 className="font-display text-5xl md:text-7xl uppercase max-w-5xl leading-[0.95]">
+                <span
+                  key={idx}
+                  className="block text-primary animate-in fade-in slide-in-from-bottom-2 duration-500"
+                >
+                  {rotating[idx]}
+                </span>
+                <span className="block">built to last.</span>
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg text-muted-foreground">
+                Commercial, industrial and strata fencing, gates and metal work across the Fraser Valley and Lower Mainland. Residential projects welcome too.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href={SITE.phoneHref} className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3.5 uppercase text-sm font-semibold tracking-wide rounded-sm shadow-[var(--shadow-weld)]">
+                  <Phone className="h-4 w-4" /> {SITE.phone}
+                </a>
+                <Link to="/contact" className="inline-flex items-center gap-2 border border-border px-6 py-3.5 uppercase text-sm font-semibold tracking-wide rounded-sm hover:bg-accent">
+                  Request a Quote <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
           </div>
 
           <div className="mt-8 grid sm:grid-cols-2 gap-4 max-w-3xl">
@@ -296,7 +308,7 @@ function Home() {
           </Link>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {SERVICES.map((s, i) => {
+          {SERVICES.map((s) => {
             const img = FEATURES.find((f) => f.to === s.to);
             return (
               <article
@@ -315,7 +327,6 @@ function Home() {
                       src={img.src}
                       alt={img.alt}
                       title={img.title}
-                      priority={i === 0}
                       className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
                     />
                     <span className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition inline-flex items-center gap-1 text-[10px] uppercase tracking-widest bg-primary text-primary-foreground px-2 py-1 rounded-sm">
@@ -555,12 +566,11 @@ function Home() {
 }
 
 function SmartImage({
-  src, alt, title, priority, className,
+  src, alt, title, className,
 }: {
   src: string;
   alt: string;
   title?: string;
-  priority?: boolean;
   className?: string;
 }) {
   const [loaded, setLoaded] = useState(false);
@@ -579,9 +589,8 @@ function SmartImage({
         width={1200}
         height={900}
         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-        loading={priority ? "eager" : "lazy"}
+        loading="lazy"
         decoding="async"
-        {...(priority ? { fetchPriority: "high" as const } : {})}
         onLoad={() => setLoaded(true)}
         className={className}
       />
