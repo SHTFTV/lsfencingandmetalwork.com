@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell, PageHero, CtaStrip } from "@/components/PageShell";
+import { FeaturedProjectCards } from "@/components/FeaturedProjectCards";
 import { ArrowRight } from "lucide-react";
 import { GalleryTile, useLightbox } from "@/components/ImageLightbox";
 import { CATEGORIES, GALLERY_ITEMS } from "@/lib/gallery-items";
@@ -33,8 +34,11 @@ function Page() {
         intro="Fences, gates, handrails, workshop fabrication and site work photographed by LS Fencing & Metal Work. Tap a photo for a closer look."
       />
 
-      <section className="container-industrial py-10">
-        <div id="luke-photo-update" className="mb-8 border-l-2 border-primary pl-5"><h2 className="font-display text-2xl uppercase">Photos from Luke</h2><p className="text-muted-foreground mt-2">50 distinct photographs supplied October 23, 2026, including cantilever gates, galvanized handrails and a baseball backstop. Photo credit: LS Fencing &amp; Metal Work. This delivery includes archive work; the delivery date is not the installation date. Locations appear only where supplied.</p></div>
+      <FeaturedProjectCards className="container-industrial py-10" />
+
+      <section className="container-industrial py-10" aria-labelledby="all-project-photos">
+        <h2 id="all-project-photos" className="mb-4 font-display text-2xl uppercase">Browse project photographs</h2>
+        <p id="luke-photo-update" className="mb-8 border-l-2 border-primary pl-5 text-muted-foreground">The gallery includes archive photographs supplied by Luke, including the October 23, 2026 set of gates, handrails and a baseball backstop. Photo credit: LS Fencing &amp; Metal Work. Locations appear where supplied.</p>
         <div className="flex flex-wrap gap-2 mb-8">
           {CATEGORIES.map((c) => (
             <a

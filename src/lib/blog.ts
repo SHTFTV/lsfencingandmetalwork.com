@@ -1,5 +1,6 @@
 import { chainLinkOptionsPost } from "./blog/chain-link-options";
 import { planningPosts } from "./blog/planning-guides";
+import { projectPosts } from "./blog/project-updates";
 import { buildCityPosts } from "./blog/city-post";
 
 export interface FaqItem {
@@ -26,6 +27,7 @@ export interface BlogPost {
   ogImage: string;
   /** Optional caption used in image sitemap. */
   ogImageCaption?: string;
+  ogImageAlt?: string;
   /** Structured body rendered by the post renderer. */
   body: Array<
     | { type: "p"; text: string }
@@ -891,7 +893,7 @@ const legacyPosts: BlogPost[] = [
   },
 ];
 
-export const POSTS: BlogPost[] = [chainLinkOptionsPost, ...planningPosts, ...buildCityPosts(), ...legacyPosts].sort((a, b) =>
+export const POSTS: BlogPost[] = [chainLinkOptionsPost, ...projectPosts, ...planningPosts, ...buildCityPosts(), ...legacyPosts].sort((a, b) =>
   b.date.localeCompare(a.date),
 );
 
@@ -933,8 +935,9 @@ export function getPostImage(post: Pick<BlogPost, "ogImage">): string {
  * readers and image search both get something meaningful.
  */
 export function getPostImageAlt(
-  post: Pick<BlogPost, "ogImageCaption" | "title" | "cityName" | "region" | "tags">,
+  post: Pick<BlogPost, "ogImageAlt" | "ogImageCaption" | "title" | "cityName" | "region" | "tags">,
 ): string {
+  if (post.ogImageAlt?.trim()) return post.ogImageAlt.trim();
   if (post.ogImageCaption && post.ogImageCaption.trim().length > 0) {
     return post.ogImageCaption;
   }

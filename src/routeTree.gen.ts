@@ -73,6 +73,7 @@ import { Route as WhyYouShouldConsiderFencingAsAnOptionRouteImport } from './rou
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as LocationsSlugRouteImport } from './routes/locations.$slug'
+import { Route as ProjectsSlugRouteImport } from './routes/projects/$slug'
 import { Route as ProjectsCantileverGatesChilliwackRouteImport } from './routes/projects/cantilever-gates-chilliwack'
 import { Route as ProjectsCooperRentalsLangleyRouteImport } from './routes/projects/cooper-rentals-langley'
 import { Route as ProjectsHeatherbraeBuildersSurreyRouteImport } from './routes/projects/heatherbrae-builders-surrey'
@@ -420,6 +421,11 @@ const LocationsSlugRoute = LocationsSlugRouteImport.update({
   path: '/locations/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProjectsSlugRoute = ProjectsSlugRouteImport.update({
+  id: '/projects/$slug',
+  path: '/projects/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProjectsCantileverGatesChilliwackRoute =
   ProjectsCantileverGatesChilliwackRouteImport.update({
     id: '/projects/cantilever-gates-chilliwack',
@@ -542,6 +548,7 @@ export interface FileRoutesByFullPath {
   '/why-you-should-consider-fencing-as-an-option': typeof WhyYouShouldConsiderFencingAsAnOptionRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/$slug': typeof LocationsSlugRoute
+  '/projects/$slug': typeof ProjectsSlugRoute
   '/projects/cantilever-gates-chilliwack': typeof ProjectsCantileverGatesChilliwackRoute
   '/projects/cooper-rentals-langley': typeof ProjectsCooperRentalsLangleyRoute
   '/projects/heatherbrae-builders-surrey': typeof ProjectsHeatherbraeBuildersSurreyRoute
@@ -617,6 +624,7 @@ export interface FileRoutesByTo {
   '/why-you-should-consider-fencing-as-an-option': typeof WhyYouShouldConsiderFencingAsAnOptionRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/$slug': typeof LocationsSlugRoute
+  '/projects/$slug': typeof ProjectsSlugRoute
   '/projects/cantilever-gates-chilliwack': typeof ProjectsCantileverGatesChilliwackRoute
   '/projects/cooper-rentals-langley': typeof ProjectsCooperRentalsLangleyRoute
   '/projects/heatherbrae-builders-surrey': typeof ProjectsHeatherbraeBuildersSurreyRoute
@@ -694,6 +702,7 @@ export interface FileRoutesById {
   '/why-you-should-consider-fencing-as-an-option': typeof WhyYouShouldConsiderFencingAsAnOptionRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/locations/$slug': typeof LocationsSlugRoute
+  '/projects/$slug': typeof ProjectsSlugRoute
   '/projects/cantilever-gates-chilliwack': typeof ProjectsCantileverGatesChilliwackRoute
   '/projects/cooper-rentals-langley': typeof ProjectsCooperRentalsLangleyRoute
   '/projects/heatherbrae-builders-surrey': typeof ProjectsHeatherbraeBuildersSurreyRoute
@@ -771,6 +780,7 @@ export interface FileRouteTypes {
     | '/why-you-should-consider-fencing-as-an-option'
     | '/blog/$slug'
     | '/locations/$slug'
+    | '/projects/$slug'
     | '/projects/cantilever-gates-chilliwack'
     | '/projects/cooper-rentals-langley'
     | '/projects/heatherbrae-builders-surrey'
@@ -846,6 +856,7 @@ export interface FileRouteTypes {
     | '/why-you-should-consider-fencing-as-an-option'
     | '/blog/$slug'
     | '/locations/$slug'
+    | '/projects/$slug'
     | '/projects/cantilever-gates-chilliwack'
     | '/projects/cooper-rentals-langley'
     | '/projects/heatherbrae-builders-surrey'
@@ -922,6 +933,7 @@ export interface FileRouteTypes {
     | '/why-you-should-consider-fencing-as-an-option'
     | '/blog/$slug'
     | '/locations/$slug'
+    | '/projects/$slug'
     | '/projects/cantilever-gates-chilliwack'
     | '/projects/cooper-rentals-langley'
     | '/projects/heatherbrae-builders-surrey'
@@ -999,6 +1011,7 @@ export interface RootRouteChildren {
   WhyYouShouldConsiderFencingAsAnOptionRoute: typeof WhyYouShouldConsiderFencingAsAnOptionRoute
   BlogSlugRoute: typeof BlogSlugRoute
   LocationsSlugRoute: typeof LocationsSlugRoute
+  ProjectsSlugRoute: typeof ProjectsSlugRoute
   ProjectsCantileverGatesChilliwackRoute: typeof ProjectsCantileverGatesChilliwackRoute
   ProjectsCooperRentalsLangleyRoute: typeof ProjectsCooperRentalsLangleyRoute
   ProjectsHeatherbraeBuildersSurreyRoute: typeof ProjectsHeatherbraeBuildersSurreyRoute
@@ -1460,6 +1473,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/projects/$slug': {
+      id: '/projects/$slug'
+      path: '/projects/$slug'
+      fullPath: '/projects/$slug'
+      preLoaderRoute: typeof ProjectsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/projects/cantilever-gates-chilliwack': {
       id: '/projects/cantilever-gates-chilliwack'
       path: '/projects/cantilever-gates-chilliwack'
@@ -1618,6 +1638,7 @@ const rootRouteChildren: RootRouteChildren = {
     WhyYouShouldConsiderFencingAsAnOptionRoute,
   BlogSlugRoute: BlogSlugRoute,
   LocationsSlugRoute: LocationsSlugRoute,
+  ProjectsSlugRoute: ProjectsSlugRoute,
   ProjectsCantileverGatesChilliwackRoute:
     ProjectsCantileverGatesChilliwackRoute,
   ProjectsCooperRentalsLangleyRoute: ProjectsCooperRentalsLangleyRoute,

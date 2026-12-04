@@ -4,6 +4,7 @@
   <!-- Canonical, indexable URLs only. -->
   <url>
     <loc>https://lsfencingandmetalwork.com/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,6 +15,7 @@
   </url>
   <url>
     <loc>https://lsfencingandmetalwork.com/gallery</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -39,6 +41,7 @@
   </url>
   <url>
     <loc>https://lsfencingandmetalwork.com/blog</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -121,6 +124,50 @@
     <loc>https://lsfencingandmetalwork.com/projects/railing-installation-maple-ridge</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lsfencingandmetalwork.com/projects/abbotsford-black-chain-link-fence</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lsfencingandmetalwork.com/project-photos/abbotsford-black-chain-link-5774.jpg</image:loc>
+      <image:title>Six-foot black chain-link fence in Abbotsford</image:title>
+      <image:caption>Black chain-link fence with privacy slats behind tall evergreens in Abbotsford</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lsfencingandmetalwork.com/projects/chilliwack-mmcd-handrail</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lsfencingandmetalwork.com/project-photos/chilliwack-mmcd-handrail-5011.jpg</image:loc>
+      <image:title>MMCD handrail installation in Chilliwack</image:title>
+      <image:caption>Three horizontal rails across a curved row of concrete blocks beside a road in Chilliwack</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lsfencingandmetalwork.com/blog/abbotsford-six-foot-black-chain-link-fence</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lsfencingandmetalwork.com/project-photos/abbotsford-black-chain-link-share.jpg</image:loc>
+      <image:title>Abbotsford’s six-foot black chain-link fence uses open mesh and privacy slats</image:title>
+      <image:caption>Six-foot black chain link with privacy slats in Abbotsford. Photo: LS Fencing &amp; Metal Work.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lsfencingandmetalwork.com/blog/chilliwack-mmcd-handrail-installation</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lsfencingandmetalwork.com/project-photos/chilliwack-mmcd-handrail-share.jpg</image:loc>
+      <image:title>Chilliwack MMCD handrail installation follows a curved roadside edge</image:title>
+      <image:caption>Three-rail roadside installation in Chilliwack. Photo: LS Fencing &amp; Metal Work.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://lsfencingandmetalwork.com/blog/aluminum-vs-ornamental-steel-fencing</loc>

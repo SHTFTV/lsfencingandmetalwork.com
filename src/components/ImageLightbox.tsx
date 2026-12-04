@@ -195,7 +195,7 @@ function Lightbox({
         type="button"
         onClick={(e) => { e.stopPropagation(); onClose(); }}
         aria-label="Close"
-        className="absolute top-4 right-4 h-10 w-10 flex items-center justify-center rounded-sm border border-white/20 text-white/80 hover:text-white hover:border-white focus:outline-none focus:ring-2 focus:ring-primary transition"
+        className="absolute z-10 bg-black/60 top-4 right-4 h-10 w-10 flex items-center justify-center rounded-sm border border-white/20 text-white/80 hover:text-white hover:border-white focus:outline-none focus:ring-2 focus:ring-primary transition"
       >
         <X className="h-5 w-5" />
       </button>
@@ -203,7 +203,7 @@ function Lightbox({
         type="button"
         onClick={(e) => { e.stopPropagation(); onPrev(); }}
         aria-label="Previous"
-        className="absolute left-4 top-1/2 -translate-y-1/2 h-12 w-12 flex items-center justify-center rounded-sm border border-white/20 text-white/80 hover:text-white hover:border-white focus:outline-none focus:ring-2 focus:ring-primary transition"
+        className="absolute z-10 bg-black/60 left-4 top-1/2 -translate-y-1/2 h-12 w-12 flex items-center justify-center rounded-sm border border-white/20 text-white/80 hover:text-white hover:border-white focus:outline-none focus:ring-2 focus:ring-primary transition"
       >
         <ChevronLeft className="h-6 w-6" />
       </button>
@@ -211,7 +211,7 @@ function Lightbox({
         type="button"
         onClick={(e) => { e.stopPropagation(); onNext(); }}
         aria-label="Next"
-        className="absolute right-4 top-1/2 -translate-y-1/2 h-12 w-12 flex items-center justify-center rounded-sm border border-white/20 text-white/80 hover:text-white hover:border-white focus:outline-none focus:ring-2 focus:ring-primary transition"
+        className="absolute z-10 bg-black/60 right-4 top-1/2 -translate-y-1/2 h-12 w-12 flex items-center justify-center rounded-sm border border-white/20 text-white/80 hover:text-white hover:border-white focus:outline-none focus:ring-2 focus:ring-primary transition"
       >
         <ChevronRight className="h-6 w-6" />
       </button>

@@ -5,7 +5,7 @@ import { DEFAULT_BLOG_IMAGE, getPostImage, getPostImageAlt } from "@/lib/blog";
 type Variant = "hero" | "thumb";
 
 interface Props {
-  post: Pick<BlogPost, "ogImage" | "ogImageCaption" | "title" | "cityName" | "region" | "tags">;
+  post: Pick<BlogPost, "ogImage" | "ogImageAlt" | "ogImageCaption" | "title" | "cityName" | "region" | "tags">;
   variant?: Variant;
   eager?: boolean;
   className?: string;

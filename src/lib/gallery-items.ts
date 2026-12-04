@@ -1,4 +1,5 @@
 import lukePhotos from "./luke-photos.json";
+import { FEATURED_PROJECTS } from "./featured-projects";
 import img4ftGalv from "@/assets/gallery/4ft-galv-residential.jpeg";
 import img6ftBarb from "@/assets/gallery/6ft-galv-barb-abbotsford.jpeg";
 import img8ftSecurity from "@/assets/gallery/8ft-galv-commercial-security.jpeg";
@@ -125,7 +126,7 @@ export function itemsByCategory(category: GalleryCategory | GalleryCategory[]): 
 }
 
 // New delivery first; keep earlier photographs that are not the same view.
-export const GALLERY_ITEMS: GalleryItem[] = [...(lukePhotos as GalleryItem[]), ...EXISTING_GALLERY_ITEMS.filter(item => ![imgExcavation,imgBaseballBackstop,imgHighSecurityFarm,imgUtilityEnclosure,imgCantileverSlatGate,imgStrataCompound,imgCustomCedar,imgBarbTrailAbbotsford,imgBlackSchool].includes(item.src))];
+export const GALLERY_ITEMS: GalleryItem[] = [...FEATURED_PROJECTS.map((project) => project.photos[0]), ...(lukePhotos as GalleryItem[]), ...EXISTING_GALLERY_ITEMS.filter(item => ![imgExcavation,imgBaseballBackstop,imgHighSecurityFarm,imgUtilityEnclosure,imgCantileverSlatGate,imgStrataCompound,imgCustomCedar,imgBarbTrailAbbotsford,imgBlackSchool].includes(item.src))];
 
 /** Same photograph, including earlier crops and re-encoded assets. */
 export function photoIdentity(src: string): string {
