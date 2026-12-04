@@ -27,6 +27,23 @@ test.describe("/contact multi-step quote validation", () => {
     await expect(page.getByText("Pick a timeline")).toBeVisible();
   });
 
+  test("Back keeps the service picker open and a new selection advances", async ({ page }) => {
+    await page.goto("/contact");
+    await waitForHydration(page);
+    await page.clock.install();
+    await page.getByRole("radio", { name: "Chain Link Fencing" }).check();
+    await page.clock.runFor(250);
+    await expect(page.getByText("Approximate linear feet")).toBeVisible();
+
+    await page.getByRole("button", { name: "Back", exact: true }).click();
+    await page.clock.runFor(250);
+    await expect(page.getByRole("radio", { name: "Chain Link Fencing" })).toBeChecked();
+
+    await page.getByRole("radio", { name: "Welding / Repair" }).check();
+    await page.clock.runFor(250);
+    await expect(page.getByText(/No linear-feet or gate details needed/i)).toBeVisible();
+  });
+
   test("non-fence service skips linear feet and gate fields", async ({ page }) => {
     await page.goto("/contact");
     await waitForHydration(page);

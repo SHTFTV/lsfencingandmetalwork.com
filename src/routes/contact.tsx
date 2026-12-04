@@ -179,10 +179,14 @@ function Contact() {
   const isFence = service ? FENCE_SERVICES.has(service) : false;
   const needsGate = service ? isFence || GATE_ONLY_SERVICES.has(service) : false;
 
-  // Auto-advance step 0 → step 1 the moment a service is selected
+  // Advance on prefill or a new selection. Back should leave the service picker open.
+  const lastAdvancedService = useRef<FormValues["service"] | undefined>(undefined);
   useEffect(() => {
-    if (step === 0 && service) {
-      const t = setTimeout(() => setStep(1), 220);
+    if (step === 0 && service && service !== lastAdvancedService.current) {
+      const t = setTimeout(() => {
+        lastAdvancedService.current = service;
+        setStep(1);
+      }, 220);
       return () => clearTimeout(t);
     }
   }, [service, step]);
@@ -250,7 +254,8 @@ function Contact() {
         service,
         ...attribution,
       });
-      setStep((s) => (s + 1) as 0 | 1 | 2);
+      if (currentStep === 0) lastAdvancedService.current = getValues("service");
+      setStep(currentStep === 0 ? 1 : 2);
     } else {
       const badFields = fields.filter((f) => Boolean((errors as Record<string, unknown>)[f]));
       trackQuoteEvent({
