@@ -10,7 +10,7 @@ import { POSTS } from "@/lib/blog";
 import { BlogImage } from "@/components/BlogImage";
 
 import { trackNavClick, utmSearch } from "@/lib/analytics";
-import { ArrowRight, Phone, ShieldCheck, Hammer, MapPin, X, ZoomIn, Calendar } from "lucide-react";
+import { ArrowRight, Phone, ShieldCheck, Hammer, MapPin, X, ZoomIn, Calendar, Pause, Play } from "lucide-react";
 import cantileverImg from "@/assets/gallery/8x16-cantilever-slat-gate-abbotsford.jpg";
 import commercialImg from "@/assets/gallery/8ft-galv-commercial-security.jpeg";
 import ornamentalImg from "@/assets/gallery/ornamental-powdercoat-chilliwack.jpeg";
@@ -23,7 +23,12 @@ import weldingImg from "@/assets/gallery/shop-welding-kubota-fabrication.jpg";
 import excavationImg from "@/assets/gallery/kubota-kx033-excavator-post-line.jpg";
 import snowImg from "@/assets/gallery/ls-fencing-truck-skidsteer.jpeg";
 
-const heroFencePhoto = "/project-photos/abbotsford-black-chain-link-share.jpg";
+const heroFencePhotos = [
+  "/project-photos/abbotsford-black-chain-link-share.jpg",
+  "/gallery/4ft-galv-residential.jpeg",
+  "/luke-photos/luke-2026-10-23-14.jpg",
+  "/luke-photos/luke-2026-10-23-24.jpg",
+];
 
 type Feature = {
   to: string;
@@ -172,7 +177,7 @@ export const Route = createFileRoute("/")({
     ],
     links: [
       { rel: "canonical", href: absoluteUrl("/") },
-      { rel: "preload", as: "image", href: heroFencePhoto, fetchpriority: "high" },
+      { rel: "preload", as: "image", href: heroFencePhotos[0], fetchpriority: "high" },
     ],
     scripts: [
       localBusinessScript(),
@@ -194,6 +199,7 @@ export const Route = createFileRoute("/")({
 function Home() {
   const rotating = SERVICES.map((s) => s.label);
   const [idx, setIdx] = useState(0);
+  const [heroPhotosPaused, setHeroPhotosPaused] = useState(false);
   const [lightbox, setLightbox] = useState<Feature | null>(null);
   useEffect(() => {
     const id = setInterval(() => setIdx((i) => (i + 1) % rotating.length), 2200);
@@ -225,21 +231,33 @@ function Home() {
         <div className="container-industrial py-10 md:py-16 lg:py-24 relative">
           <div className="grid items-center gap-8 md:pr-60 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,22rem)] lg:gap-10">
             <div className="relative isolate grid aspect-video w-full max-w-lg place-items-center overflow-hidden rounded-sm border border-border bg-card lg:col-start-2 lg:row-start-1 lg:mt-10 lg:self-start">
+              <div className="ls-hero-photos absolute inset-0" data-paused={heroPhotosPaused} aria-hidden="true">
+                {heroFencePhotos.map((photo, index) => (
+                  <img
+                    key={photo}
+                    src={photo}
+                    alt=""
+                    fetchPriority={index === 0 ? "high" : "low"}
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
+                ))}
+              </div>
+              <div className="pointer-events-none absolute inset-0 bg-black/25" aria-hidden="true" />
               <img
                 src={officialLogo}
-                alt=""
+                alt="LS Fencing & Metal Work"
                 width={512}
                 height={512}
-                className="h-[72%] w-auto max-w-[60%] object-contain"
+                className="relative h-[82%] w-auto max-w-[60%] object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
               />
-              <img
-                src={heroFencePhoto}
-                alt="Six-foot black chain-link fence with privacy slats installed by LS Fencing in Abbotsford"
-                width={1200}
-                height={630}
-                fetchPriority="high"
-                className="ls-hero-fence-photo absolute inset-0 h-full w-full object-cover"
-              />
+              <button
+                type="button"
+                onClick={() => setHeroPhotosPaused((paused) => !paused)}
+                aria-label={heroPhotosPaused ? "Resume background photos" : "Pause background photos"}
+                className="absolute bottom-2 right-2 grid size-11 place-items-center rounded-full bg-black/70 text-white hover:bg-black/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white motion-reduce:hidden"
+              >
+                {heroPhotosPaused ? <Play className="size-4" aria-hidden="true" /> : <Pause className="size-4" aria-hidden="true" />}
+              </button>
             </div>
             <div className="lg:col-start-1 lg:row-start-1">
               <div className="text-xs uppercase tracking-[0.3em] text-primary mb-5">
