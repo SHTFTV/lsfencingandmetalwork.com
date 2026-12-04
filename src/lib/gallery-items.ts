@@ -125,8 +125,39 @@ export function itemsByCategory(category: GalleryCategory | GalleryCategory[]): 
   return GALLERY_ITEMS.filter((i) => cats.includes(i.category));
 }
 
-// New delivery first; keep earlier photographs that are not the same view.
-export const GALLERY_ITEMS: GalleryItem[] = [...FEATURED_PROJECTS.map((project) => project.photos[0]), ...(lukePhotos as GalleryItem[]), ...EXISTING_GALLERY_ITEMS.filter(item => ![imgExcavation,imgBaseballBackstop,imgHighSecurityFarm,imgUtilityEnclosure,imgCantileverSlatGate,imgStrataCompound,imgCustomCedar,imgBarbTrailAbbotsford,imgBlackSchool].includes(item.src))];
+const ARCHIVE_ITEMS: GalleryItem[] = [
+  ...(lukePhotos as GalleryItem[]),
+  ...EXISTING_GALLERY_ITEMS.filter(
+    (item) =>
+      ![
+        imgExcavation,
+        imgBaseballBackstop,
+        imgHighSecurityFarm,
+        imgUtilityEnclosure,
+        imgCantileverSlatGate,
+        imgStrataCompound,
+        imgCustomCedar,
+        imgBarbTrailAbbotsford,
+        imgBlackSchool,
+      ].includes(item.src),
+  ),
+];
+
+// Service previews and city articles use a representative photo from each new project.
+export const GALLERY_ITEMS: GalleryItem[] = [
+  ...FEATURED_PROJECTS.map((project) => project.photos[0]),
+  ...ARCHIVE_ITEMS,
+];
+
+// Keep all new project views in the main gallery and collapse known archive aliases.
+const galleryPhotos = [...FEATURED_PROJECTS.flatMap((project) => project.photos), ...ARCHIVE_ITEMS];
+const seenPhotos = new Set<string>();
+export const PROJECT_GALLERY_ITEMS = galleryPhotos.filter((item) => {
+  const identity = photoIdentity(item.src);
+  if (seenPhotos.has(identity)) return false;
+  seenPhotos.add(identity);
+  return true;
+});
 
 /** Same photograph, including earlier crops and re-encoded assets. */
 export function photoIdentity(src: string): string {

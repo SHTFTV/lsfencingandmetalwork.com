@@ -2,7 +2,9 @@ import { formatContentDate } from "@/lib/content-date";
 import { Link, createFileRoute, notFound } from "@tanstack/react-router";
 import { PageShell } from "@/components/PageShell";
 import { BlogImage } from "@/components/BlogImage";
+import { ProjectShowcase } from "@/components/ProjectShowcase";
 import { POSTS, getPost, getPostImage, getPostImageAlt, type BlogPost } from "@/lib/blog";
+import { FEATURED_PROJECTS } from "@/lib/featured-projects";
 import { absoluteUrl, SITE } from "@/lib/site";
 import { ArrowLeft, Calendar, Clock, CheckCircle2, ExternalLink } from "lucide-react";
 
@@ -104,6 +106,7 @@ export const Route = createFileRoute("/blog/$slug")({
 
 function Post() {
   const { post } = Route.useLoaderData() as { post: BlogPost };
+  const project = FEATURED_PROJECTS.find((entry) => entry.blogSlug === post.slug);
   return (
     <PageShell>
       <article>
@@ -153,6 +156,9 @@ function Post() {
             <h2 className="font-display uppercase text-lg mb-3">On this page</h2>
             <ul className="space-y-2 text-sm">
               {post.body.map((block, i) => block.type === "h2" ? <li key={i}><a className="underline underline-offset-4 hover:text-primary" href={`#section-${i}`}>{block.text}</a></li> : null)}
+              {project && (
+                <li><a className="underline underline-offset-4 hover:text-primary" href="#project-photos">Project photographs</a></li>
+              )}
             </ul>
           </nav>
           <div className="prose-industrial space-y-5">
@@ -199,6 +205,19 @@ function Post() {
               }
             })}
           </div>
+
+          {project && (
+            <div id="project-photos" className="mt-14 scroll-mt-24">
+              <ProjectShowcase
+                items={project.photos}
+                limit={project.photos.length}
+                eyebrow=""
+                title="Project photographs"
+                subtitle="Photos supplied by LS Fencing & Metal Work. Select a photo to see the full view."
+                surface={`blog-${project.slug}`}
+              />
+            </div>
+          )}
 
           {post.faq && post.faq.length > 0 && (
             <section className="mt-14" aria-labelledby="faq-heading">

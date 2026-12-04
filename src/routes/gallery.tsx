@@ -3,7 +3,7 @@ import { PageShell, PageHero, CtaStrip } from "@/components/PageShell";
 import { FeaturedProjectCards } from "@/components/FeaturedProjectCards";
 import { ArrowRight } from "lucide-react";
 import { GalleryTile, useLightbox } from "@/components/ImageLightbox";
-import { CATEGORIES, GALLERY_ITEMS } from "@/lib/gallery-items";
+import { CATEGORIES, PROJECT_GALLERY_ITEMS } from "@/lib/gallery-items";
 import imgBlackSchool from "@/assets/gallery/black-vinyl-school-surrey.png";
 
 export const Route = createFileRoute("/gallery")({
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/gallery")({
 });
 
 function Page() {
-  const lb = useLightbox(GALLERY_ITEMS, { surface: "gallery" });
+  const lb = useLightbox(PROJECT_GALLERY_ITEMS, { surface: "gallery" });
 
   return (
     <PageShell>
@@ -38,6 +38,7 @@ function Page() {
 
       <section className="container-industrial py-10" aria-labelledby="all-project-photos">
         <h2 id="all-project-photos" className="mb-4 font-display text-2xl uppercase">Browse project photographs</h2>
+        <p className="mb-4 text-muted-foreground">The first nine photographs show the Abbotsford black chain-link fence and the Chilliwack handrail.</p>
         <p id="luke-photo-update" className="mb-8 border-l-2 border-primary pl-5 text-muted-foreground">The gallery includes archive photographs supplied by Luke, including the October 23, 2026 set of gates, handrails and a baseball backstop. Photo credit: LS Fencing &amp; Metal Work. Locations appear where supplied.</p>
         <div className="flex flex-wrap gap-2 mb-8">
           {CATEGORIES.map((c) => (
@@ -52,10 +53,10 @@ function Page() {
         </div>
 
         <div id="all" className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {GALLERY_ITEMS.map((it, i) => (
+          {PROJECT_GALLERY_ITEMS.map((it, i) => (
             <GalleryTile
               key={it.src}
-              id={GALLERY_ITEMS.findIndex(item => item.category === it.category) === i ? it.category.toLowerCase().replace(/\s+/g, "-") : undefined}
+              id={PROJECT_GALLERY_ITEMS.findIndex(item => item.category === it.category) === i ? it.category.toLowerCase().replace(/\s+/g, "-") : undefined}
               item={it}
               onClick={() => lb.openAt(i)}
               refCallback={lb.registerTile(i)}
