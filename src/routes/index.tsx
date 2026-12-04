@@ -229,8 +229,8 @@ function Home() {
       {/* Hero */}
       <section className="relative border-b border-border grid-lines overflow-hidden">
         <div className="container-industrial py-10 md:py-16 lg:py-24 relative">
-          <div className="grid items-center gap-8 md:pr-60 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,22rem)] lg:gap-10">
-            <div className="relative isolate grid aspect-video w-full max-w-lg place-items-center overflow-hidden rounded-sm border border-border bg-card lg:col-start-2 lg:row-start-1 lg:mt-10 lg:self-start">
+          <div className="grid items-center gap-8 md:pr-60 lg:grid-cols-[minmax(0,1fr)_minmax(0,50%)] lg:gap-10">
+            <div className="relative isolate grid aspect-[4/3] w-full max-w-xl place-items-center overflow-hidden rounded-sm border border-border bg-card sm:aspect-[16/10] lg:col-start-2 lg:row-start-1 lg:mt-10 lg:self-start">
               <div className="ls-hero-photos absolute inset-0" data-paused={heroPhotosPaused} aria-hidden="true">
                 {heroFencePhotos.map((photo, index) => (
                   <img
@@ -248,7 +248,7 @@ function Home() {
                 alt="LS Fencing & Metal Work"
                 width={512}
                 height={512}
-                className="relative h-[82%] w-auto max-w-[60%] object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
+                className="relative h-[82%] max-h-40 w-auto max-w-[60%] object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
               />
               <button
                 type="button"
@@ -263,7 +263,7 @@ function Home() {
               <div className="text-xs uppercase tracking-[0.3em] text-primary mb-5">
                 Fraser Valley · Lower Mainland · Since 2011
               </div>
-              <h1 className="font-display text-5xl md:text-7xl uppercase max-w-5xl leading-[0.95]">
+              <h1 className="font-display text-5xl md:text-7xl lg:text-[clamp(3rem,5.3vw,4.5rem)] uppercase max-w-5xl leading-[0.95]">
                 <span
                   key={idx}
                   className="block text-primary animate-in fade-in slide-in-from-bottom-2 duration-500"
