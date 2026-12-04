@@ -5,6 +5,11 @@
   "buildCommand": "pnpm run build",
   "redirects": [
     {
+      "source": "/contact-us",
+      "destination": "https://lsfencingandmetalwork.com/contact",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {
