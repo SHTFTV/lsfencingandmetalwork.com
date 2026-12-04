@@ -223,7 +223,7 @@ function Home() {
       {/* Hero */}
       <section className="relative border-b border-border grid-lines overflow-hidden">
         <div className="container-industrial py-10 md:py-16 lg:py-24 relative">
-          <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,24rem)] lg:gap-12">
+          <div className="grid items-center gap-8 md:pr-60 lg:grid-cols-[minmax(0,1fr)_minmax(16rem,22rem)] lg:gap-10">
             <div className="relative isolate grid aspect-video w-full max-w-lg place-items-center overflow-hidden rounded-sm border border-border bg-card lg:col-start-2 lg:row-start-1">
               <img
                 src={officialLogo}
