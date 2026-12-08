@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://lsfencingandmetalwork.com/blog</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -515,4 +515,13 @@
   <url><loc>https://lsfencingandmetalwork.com/blog/fence-gate-repair-or-replacement-checklist</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://lsfencingandmetalwork.com/strata-fencing</loc><lastmod>2026-10-07</lastmod></url>
 <url><loc>https://lsfencingandmetalwork.com/blog/chain-link-fencing-options-residential-commercial-high-security</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority><image:image><image:loc>https://lsfencingandmetalwork.com/og/chain-link-options-guide.jpg</image:loc><image:title>Chain Link Fencing Options Guide</image:title><image:caption>Original explanatory illustration by LS Fencing editorial.</image:caption></image:image></url>
+  <url>
+    <loc>https://lsfencingandmetalwork.com/blog/panic-bar-chain-link-gate</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lsfencingandmetalwork.com/og/chain-link-gate-panic-bar.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
