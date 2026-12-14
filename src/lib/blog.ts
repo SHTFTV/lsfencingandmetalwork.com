@@ -1,3 +1,4 @@
+import { valleyChainLinkPost } from "./blog/fraser-valley-chain-link";
 import { chainLinkOptionsPost } from "./blog/chain-link-options";
 import { panicBarPost } from "./blog/panic-bar";
 import { planningPosts } from "./blog/planning-guides";
@@ -894,7 +895,7 @@ const legacyPosts: BlogPost[] = [
   },
 ];
 
-export const POSTS: BlogPost[] = [panicBarPost, chainLinkOptionsPost, ...projectPosts, ...planningPosts, ...buildCityPosts(), ...legacyPosts].sort((a, b) =>
+export const POSTS: BlogPost[] = [valleyChainLinkPost, panicBarPost, chainLinkOptionsPost, ...projectPosts, ...planningPosts, ...buildCityPosts(), ...legacyPosts].sort((a, b) =>
   b.date.localeCompare(a.date),
 );
 

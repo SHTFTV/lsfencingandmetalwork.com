@@ -4,7 +4,7 @@
   <!-- Canonical, indexable URLs only. -->
   <url>
     <loc>https://lsfencingandmetalwork.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://lsfencingandmetalwork.com/blog</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -124,11 +124,13 @@
   </url>
   <url>
     <loc>https://lsfencingandmetalwork.com/chilliwack-chain-link-fence-company</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lsfencingandmetalwork.com/abbotsford-chain-link-fence-contractor</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -522,6 +524,18 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://lsfencingandmetalwork.com/og/chain-link-gate-panic-bar.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lsfencingandmetalwork.com/blog/chain-link-fencing-abbotsford-chilliwack-slopes-gates</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://lsfencingandmetalwork.com/project-photos/abbotsford-black-chain-link-5775.jpg</image:loc>
+      <image:caption>Open black chain link in Abbotsford</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://lsfencingandmetalwork.com/gallery/black-chainlink-hillside-chilliwack.jpg</image:loc>
+      <image:caption>Black chain link on a Chilliwack hillside</image:caption>
     </image:image>
   </url>
 </urlset>
