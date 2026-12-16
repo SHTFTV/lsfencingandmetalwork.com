@@ -92,6 +92,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { name: "twitter:image", content: image },
         { name: "twitter:image:alt", content: imageAlt },
 
+        ...(post.slug === "chain-link-fence-around-mature-trees" ? [{ property: "og:image:type", content: "image/jpeg" }, { property: "og:image:width", content: "960" }, { property: "og:image:height", content: "720" }] : []),
         { property: "article:published_time", content: post.date },
         { property: "article:modified_time", content: post.updated ?? post.date },
         { name: "robots", content: "index, follow, max-image-preview:large" },

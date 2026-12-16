@@ -97,6 +97,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "geo.placename", content: "Fraser Valley & Lower Mainland" },
     ],
     links: [
+      { rel: "alternate", type: "application/rss+xml", title: "LS Fencing & Metal Work Blog", href: "/feed.xml" },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
       { rel: "icon", type: "image/png", sizes: "16x16", href: "/favicon-16x16.png" },
