@@ -15,7 +15,7 @@ export const projectPosts: BlogPost[] = [
     "Abbotsford"
   ],
   "ogImage": "/project-photos/abbotsford-four-foot-share.jpg",
-  "ogImageAlt": "Four-foot black chain-link gate between short fence runs above a curved backyard wall in Abbotsford",
+  "ogImageAlt": "Black chain-link gate viewed across the lawn between hedges at an Abbotsford home",
   "ogImageCaption": "Four-foot black chain-link fence in Abbotsford — LS Fencing & Metal Work",
   "body": [
     {
@@ -132,7 +132,7 @@ export const projectPosts: BlogPost[] = [
     },
     {
       "type": "p",
-      "text": "On the LS Fencing project, looking back across the yard reveals the face of a wall that is hard to read from above. In your yard the missing detail might be an overhanging branch or an old concrete strip behind a planter. The second angle gives the estimator a chance to spot it."
+      "text": "In the Abbotsford backyard, the view across the lawn shows the gate, while the side view reveals a narrow strip of grass beside the hedge. Take both angles in your own yard so the estimator can see the approach to the gate and the space available along the fence."
     },
     {
       "type": "h3",
@@ -275,10 +275,6 @@ export const projectPosts: BlogPost[] = [
     {
       "to": "/abbotsford-chain-link-fence-contractor",
       "label": "Abbotsford chain-link fencing services"
-    },
-    {
-      "to": "/projects/abbotsford-black-chain-link-fence",
-      "label": "Compare the six-foot Abbotsford installation"
     }
   ],
   "externalLinks": [
@@ -291,8 +287,8 @@ export const projectPosts: BlogPost[] = [
 },
 {
   "slug": "burke-mountain-secondary-chain-link-field-notes",
-  "title": "What should a project team include in a fencing enquiry?",
-  "description": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend.",
+  "title": "How to map hillside fencing at Burke Mountain Secondary in Coquitlam",
+  "description": "Six construction photos show black chain-link fencing beside a paved walkway and above exposed rock at Burke Mountain Secondary in Coquitlam, BC.",
   "cityName": "Coquitlam",
   "date": "2026-12-17",
   "readMinutes": 2,
@@ -302,36 +298,56 @@ export const projectPosts: BlogPost[] = [
     "Coquitlam"
   ],
   "ogImage": "/project-photos/burke-mountain-secondary-share.jpg",
-  "ogImageAlt": "Black chain link beside a paved path with a rock cut opposite",
+  "ogImageAlt": "Black chain-link fencing beside a paved walkway opposite a rock cut at Burke Mountain Secondary",
   "ogImageCaption": "Burke Mountain Secondary chain-link fencing — LS Fencing & Metal Work",
   "body": [
     {
       "type": "p",
-      "text": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend."
+      "text": "At Burke Mountain Secondary in Coquitlam, a photograph taken on the paved walkway shows black chain link on one side and exposed rock on the other. A photograph taken from lower down shows two lines of fencing at different heights. Which line would you mean if you asked for a price for “the fence by the rock”?"
     },
     {
       "type": "h2",
-      "text": "Two views of the same change in grade"
+      "text": "Start with the paved walkway"
     },
     {
       "type": "p",
-      "text": "From the path, the top rail appears as a long line against the hillside. Viewed from below, the height of the exposed wall becomes clear. The photographs show why a single view from the upper path tells only part of the story."
+      "text": "In the first two LS Fencing & Metal Work photographs, the edge of the pavement gives you a line to follow. The black posts are easy to trace against the view beyond the mesh. The rock cut on the opposite side helps orient the reader when the camera turns."
     },
     {
       "type": "p",
-      "text": "At the curved section, the mesh follows successive posts around the bend. Looking back in the opposite direction shows the corridor between the rock face and the fence. These are construction-stage photographs of the fencing work."
+      "text": "For a fencing enquiry, mark the section beside the walkway on a current site plan. Add an arrow at the point where the photograph was taken. Give the photograph and the line on the plan the same name so the estimator can match them quickly."
     },
     {
       "type": "h2",
-      "text": "What should a project team include in a fencing enquiry?"
+      "text": "Look up from the lower track"
     },
     {
       "type": "p",
-      "text": "Send the current site plan, wall details and photographs from accessible viewpoints. Identify changes of direction and sections beside paths or vehicle access. Use the drawings and project specifications for dimensions and attachment requirements."
+      "text": "The third and fourth images show why elevation matters. Against the pale rock, you can distinguish a higher run from another below it. In the fifth view, the unfinished track and the road higher up the slope offer two useful landmarks."
     },
     {
       "type": "p",
-      "text": "For a site like Burke Mountain Secondary, pair an upper path photograph with a lower view of the same section. Mark both camera positions on the plan. Include the drawing revision and identify which team is providing the wall details so that the estimator can follow up on the correct section."
+      "text": "On a similar school project, give each level a separate entry in the estimate. Include a section drawing wherever the plan alone leaves the elevation unclear. If the route a crew can use during construction differs from the finished walkway, mark that access separately."
+    },
+    {
+      "type": "h2",
+      "text": "Mark the turn on the hillside"
+    },
+    {
+      "type": "p",
+      "text": "The last photograph brings the camera close to the mesh. Follow the posts into the distance and you can see the fence turn. A close view records that change of direction well, but it leaves the start and end of the run outside the frame. Pair it with a wider view and mark the bend on the drawing."
+    },
+    {
+      "type": "h2",
+      "text": "What belongs in the estimate?"
+    },
+    {
+      "type": "p",
+      "text": "Send the marked site plan, drawing revision and applicable fencing specifications with the photographs. Ask for a breakdown by location so that a change beside the walkway can be priced separately from work higher up the slope."
+    },
+    {
+      "type": "p",
+      "text": "The six construction photographs document the layout at Burke Mountain Secondary. For dimensions, post connections and the scope of each section, use the project drawings and specifications. The camera angle alone can make a distant run look much shorter than it is."
     }
   ],
   "internalLinks": [

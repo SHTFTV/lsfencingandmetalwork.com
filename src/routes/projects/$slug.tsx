@@ -81,7 +81,7 @@ function ProjectPage() {
           {study.blocks.map((b,i)=>b.type==="h2" ? <h2 id={"view-"+i} key={i} className="scroll-mt-32 pt-6 font-display text-3xl">{b.text}</h2> : b.type==="h3" ? <h3 key={i} className="pt-4 text-xl font-bold">{b.text}</h3> : <p key={i}>{b.text}</p>)}
           <h2 id="questions" className="scroll-mt-32 font-display text-3xl">Project questions</h2>
           {study.faq.map(({q,a})=><div key={q}><h3 className="text-lg font-bold">{q}</h3><p>{a}</p></div>)}
-          <p><a className="underline" href="/projects/abbotsford-black-chain-link-fence">Compare the six-foot fence with slats</a> · <a className="underline" href="/abbotsford-chain-link-fence-contractor">Explore Abbotsford fencing services</a></p>
+          <p><a className="underline" href="/abbotsford-chain-link-fence-contractor">Explore Abbotsford fencing services</a></p>
         </article>}
         <div className="flex flex-wrap gap-x-6 gap-y-3 border-t border-border pt-6 text-sm">
           <Link

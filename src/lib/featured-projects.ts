@@ -127,12 +127,12 @@ const decemberProjects: FeaturedProject[] = [
   "title": "Four-foot black chain-link fence in Abbotsford",
   "location": "Abbotsford, BC",
   "category": "Chain Link",
-  "description": "See how LS Fencing fitted four-foot black chain link and a gate along a curved wall and mature hedge in an Abbotsford backyard. Explore four site photos.",
-  "detailHeading": "How does a straight fence follow a curved backyard wall?",
+  "description": "Four photos of a four-foot black chain-link fence at an Abbotsford home show the backyard gate, the lawn and the long stretch of fencing beside the hedge.",
+  "detailHeading": "A backyard gate and a fence beside the hedge",
   "details": [
-    "Look at the top rail in the first photograph. From the hedge on the left it comes toward the camera, changes direction, crosses a gate and turns back toward the greenery on the right. The masonry edge below it makes a much smoother sweep. Those two lines tell the story of this four-foot black chain-link installation in Abbotsford, BC.",
-    "The fence follows the curve in a series of short, straight runs. Each change of direction brings the mesh back toward the line of the wall. In the middle of that sequence a rectangular gate gives access through the fence. Farther along the lawn the same black finish carries on beside a tall hedge, where the geometry is much simpler.",
-    "It is easy to miss the most interesting part of this yard from the lawn. At first glance the light grey strip looks like the outside edge of a patio. Walk around to the viewpoint in the third photograph and you can see the face of the wall and the lower ground beyond it. That second perspective changes how you read the entire installation."
+    "LS Fencing & Metal Work installed four-foot black chain-link fencing at a home in Abbotsford, BC. A framed gate opens a route through the fence at the lawn. On the long side of the yard, the black mesh runs beside a tall evergreen hedge.",
+    "From the grass, you can see the lane and trees through the gate. Look along the hedge and the view changes. Green branches fill the spaces between the wires, making the top rail the easiest part of the fence to follow.",
+    "The four photographs below show the gate from the lawn, the space between the fence and the hedge, a look back toward the wood fence and the long side of the yard. Four feet describes the height of the fencing. The gate opening would need its own measurement."
   ],
   "blogSlug": "abbotsford-four-foot-black-chain-link-field-notes",
   "blogTitle": "How to get a chain-link fence quote in Abbotsford",
@@ -141,24 +141,24 @@ const decemberProjects: FeaturedProject[] = [
   "shareImage": "/project-photos/abbotsford-four-foot-share.jpg",
   "photos": [
     {
-      "title": "Gate across the lawn",
-      "alt": "Four-foot black chain-link gate between short fence runs above a curved backyard wall in Abbotsford",
+      "title": "Backyard gate",
+      "alt": "Black chain-link gate viewed across the lawn between hedges at an Abbotsford home",
       "category": "Chain Link",
       "location": "Abbotsford, BC",
       "src": "/project-photos/abbotsford-four-foot-5080.jpg",
       "outcome": "Photo: LS Fencing & Metal Work"
     },
     {
-      "title": "The curve beside the hedge",
-      "alt": "Black fence posts and short rail sections beside curved masonry caps and a hedge",
+      "title": "Beside the hedge",
+      "alt": "Narrow strip of grass between the black fence posts and the evergreen hedge",
       "category": "Chain Link",
       "location": "Abbotsford, BC",
       "src": "/project-photos/abbotsford-four-foot-5082.jpg",
       "outcome": "Photo: LS Fencing & Metal Work"
     },
     {
-      "title": "View from the opposite side",
-      "alt": "Exposed face of the curved backyard wall visible through the mesh below a timber fence",
+      "title": "Looking back toward the wood fence",
+      "alt": "Black mesh and gate frame with a lattice-topped wood fence in the background",
       "category": "Chain Link",
       "location": "Abbotsford, BC",
       "src": "/project-photos/abbotsford-four-foot-5083.jpg",
@@ -175,71 +175,72 @@ const decemberProjects: FeaturedProject[] = [
   ]
 },
   {
-    "slug": "burke-mountain-secondary-chain-link",
-    "title": "Burke Mountain Secondary chain-link fencing",
-    "location": "Burke Mountain Secondary, Coquitlam, BC",
-    "category": "Chain Link",
-    "description": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend.",
-    "detailHeading": "Two views of the same change in grade",
-    "details": [
-      "From the path, the top rail appears as a long line against the hillside. Viewed from below, the height of the exposed wall becomes clear. The photographs show why a single view from the upper path tells only part of the story.",
-      "At the curved section, the mesh follows successive posts around the bend. Looking back in the opposite direction shows the corridor between the rock face and the fence. These are construction-stage photographs of the fencing work."
-    ],
-    "blogSlug": "burke-mountain-secondary-chain-link-field-notes",
-    "blogTitle": "What should a project team include in a fencing enquiry?",
-    "servicePath": "/chain-link-fencing",
-    "serviceLabel": "Chain-link fencing",
-    "shareImage": "/project-photos/burke-mountain-secondary-share.jpg",
-    "photos": [
-      {
-        "title": "Path beside the wall",
-        "alt": "Black chain link beside a paved path with a rock cut opposite",
-        "category": "Chain Link",
-        "location": "Burke Mountain Secondary, Coquitlam, BC",
-        "src": "/project-photos/burke-mountain-secondary-5091.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "View along the path",
-        "alt": "Fence on a concrete edge overlooking the Burke Mountain Secondary site",
-        "category": "Chain Link",
-        "location": "Burke Mountain Secondary, Coquitlam, BC",
-        "src": "/project-photos/burke-mountain-secondary-5090.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "Upper edge",
-        "alt": "Black mesh above the pale wall with street lights beyond",
-        "category": "Chain Link",
-        "location": "Burke Mountain Secondary, Coquitlam, BC",
-        "src": "/project-photos/burke-mountain-secondary-5092.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "Two elevations",
-        "alt": "Fence lines at two levels above an exposed rock face",
-        "category": "Chain Link",
-        "location": "Burke Mountain Secondary, Coquitlam, BC",
-        "src": "/project-photos/burke-mountain-secondary-5093.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "Looking back",
-        "alt": "Lower access track and fence along the top of the wall",
-        "category": "Chain Link",
-        "location": "Burke Mountain Secondary, Coquitlam, BC",
-        "src": "/project-photos/burke-mountain-secondary-5094.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "Hillside bend",
-        "alt": "Black chain link curves along the hillside against the afternoon sun",
-        "category": "Chain Link",
-        "location": "Burke Mountain Secondary, Coquitlam, BC",
-        "src": "/project-photos/burke-mountain-secondary-5098.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      }
-    ]
-  }
+  "slug": "burke-mountain-secondary-chain-link",
+  "title": "Burke Mountain Secondary chain-link fencing",
+  "location": "Burke Mountain Secondary, Coquitlam, BC",
+  "category": "Chain Link",
+  "description": "Six construction photos show black chain-link fencing beside a paved walkway and above exposed rock at Burke Mountain Secondary in Coquitlam, BC.",
+  "detailHeading": "School fencing at different elevations in Coquitlam",
+  "details": [
+    "LS Fencing & Metal Work photographed its black chain-link work at the Burke Mountain Secondary construction site in Coquitlam. The first two views follow a paved walkway. A rock cut borders one side of the path and black mesh runs along the concrete edge on the other.",
+    "The next two photographs look up from below. The dark rails stand out against the sky above the exposed rock. In the wider view you can pick out two separate fence lines at different elevations.",
+    "The fifth photograph gives a sense of the distance between the lower track and the higher roadside fence. In the final close-up, the posts change direction around the hillside. Follow the line of the mesh past the nearest post to see where the fence turns."
+  ],
+  "blogSlug": "burke-mountain-secondary-chain-link-field-notes",
+  "blogTitle": "How to map hillside fencing at Burke Mountain Secondary in Coquitlam",
+  "servicePath": "/chain-link-fencing",
+  "serviceLabel": "Chain-link fencing",
+  "shareImage": "/project-photos/burke-mountain-secondary-share.jpg",
+  "photos": [
+    {
+      "title": "Beside the paved walkway",
+      "alt": "Black chain-link fencing beside a paved walkway opposite a rock cut at Burke Mountain Secondary",
+      "category": "Chain Link",
+      "location": "Burke Mountain Secondary, Coquitlam, BC",
+      "src": "/project-photos/burke-mountain-secondary-5091.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "Along the concrete edge",
+      "alt": "Black mesh running along the edge of the path at the school construction site",
+      "category": "Chain Link",
+      "location": "Burke Mountain Secondary, Coquitlam, BC",
+      "src": "/project-photos/burke-mountain-secondary-5090.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "Above the rock cut",
+      "alt": "Black fence above exposed rock with streetlights in the distance",
+      "category": "Chain Link",
+      "location": "Burke Mountain Secondary, Coquitlam, BC",
+      "src": "/project-photos/burke-mountain-secondary-5092.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "Two elevations",
+      "alt": "Two black fence lines at different heights on the Coquitlam hillside",
+      "category": "Chain Link",
+      "location": "Burke Mountain Secondary, Coquitlam, BC",
+      "src": "/project-photos/burke-mountain-secondary-5093.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "Lower track",
+      "alt": "Unpaved track with fencing beside it and another run higher up by the road",
+      "category": "Chain Link",
+      "location": "Burke Mountain Secondary, Coquitlam, BC",
+      "src": "/project-photos/burke-mountain-secondary-5094.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "Hillside bend",
+      "alt": "Close view of black chain-link mesh turning around the hillside",
+      "category": "Chain Link",
+      "location": "Burke Mountain Secondary, Coquitlam, BC",
+      "src": "/project-photos/burke-mountain-secondary-5098.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    }
+  ]
+}
 ];
 export const FEATURED_PROJECTS = [...decemberProjects, ABBOTSFORD_FENCE, CHILLIWACK_HANDRAIL];
