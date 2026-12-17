@@ -287,12 +287,13 @@ export const projectPosts: BlogPost[] = [
 },
 {
   "slug": "burke-mountain-secondary-chain-link-field-notes",
-  "title": "How to map hillside fencing at Burke Mountain Secondary in Coquitlam",
-  "description": "Six construction photos show black chain-link fencing beside a paved walkway and above exposed rock at Burke Mountain Secondary in Coquitlam, BC.",
+  "title": "What a school fencing contractor needs to quote a hillside site in Coquitlam",
+  "description": "Planning a school fencing project in Coquitlam? See how to label fence runs, elevations and access for an estimate using photos from Burke Mountain Secondary.",
   "cityName": "Coquitlam",
   "date": "2026-12-17",
-  "readMinutes": 2,
+  "readMinutes": 3,
   "tags": [
+    "School Fencing",
     "Chain Link",
     "Project Updates",
     "Coquitlam"
@@ -301,6 +302,10 @@ export const projectPosts: BlogPost[] = [
   "ogImageAlt": "Black chain-link fencing beside a paved walkway opposite a rock cut at Burke Mountain Secondary",
   "ogImageCaption": "Burke Mountain Secondary chain-link fencing — LS Fencing & Metal Work",
   "body": [
+    {
+      "type": "p",
+      "text": "Give your school fencing contractor a current site plan with a separate label for each run, the relevant specifications and photos taken from both walkway level and below. On a hillside, two sections can look adjacent on a plan while being several levels apart."
+    },
     {
       "type": "p",
       "text": "At Burke Mountain Secondary in Coquitlam, a photograph taken on the paved walkway shows black chain link on one side and exposed rock on the other. A photograph taken from lower down shows two lines of fencing at different heights. Which line would you mean if you asked for a price for “the fence by the rock”?"
@@ -348,6 +353,18 @@ export const projectPosts: BlogPost[] = [
     {
       "type": "p",
       "text": "The six construction photographs document the layout at Burke Mountain Secondary. For dimensions, post connections and the scope of each section, use the project drawings and specifications. The camera angle alone can make a distant run look much shorter than it is."
+    },
+    {
+      "type": "h2",
+      "text": "What should a school facilities team include in a tender?"
+    },
+    {
+      "type": "p",
+      "text": "Identify the areas available to the fencing crew during each phase. If the school will be occupied during the work, list the entrances and pedestrian routes that must remain open. Include any restrictions on delivery hours and a contact for questions about access. These details vary by site."
+    },
+    {
+      "type": "p",
+      "text": "When comparing bids for a school or other public facility, check each price against the same drawing revision. Ask where one contractor’s scope ends and another’s begins, especially beside concrete edges. If a detail is missing, flag the drawing number and request clarification before comparing totals."
     }
   ],
   "internalLinks": [

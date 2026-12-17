@@ -176,18 +176,19 @@ const decemberProjects: FeaturedProject[] = [
 },
   {
   "slug": "burke-mountain-secondary-chain-link",
-  "title": "Burke Mountain Secondary chain-link fencing",
+  "title": "School fencing at Burke Mountain Secondary in Coquitlam",
   "location": "Burke Mountain Secondary, Coquitlam, BC",
   "category": "Chain Link",
-  "description": "Six construction photos show black chain-link fencing beside a paved walkway and above exposed rock at Burke Mountain Secondary in Coquitlam, BC.",
-  "detailHeading": "School fencing at different elevations in Coquitlam",
+  "description": "LS Fencing & Metal Work’s school fencing project in Coquitlam includes black chain link along a walkway and above the rock cuts at Burke Mountain Secondary.",
+  "detailHeading": "School fencing contractor in Coquitlam, BC",
   "details": [
-    "LS Fencing & Metal Work photographed its black chain-link work at the Burke Mountain Secondary construction site in Coquitlam. The first two views follow a paved walkway. A rock cut borders one side of the path and black mesh runs along the concrete edge on the other.",
+    "At Burke Mountain Secondary in Coquitlam, LS Fencing & Metal Work installed black chain-link fencing across several elevations. The first two construction photos follow a paved walkway. A rock cut borders one side of the path and black mesh runs along the concrete edge on the other.",
     "The next two photographs look up from below. The dark rails stand out against the sky above the exposed rock. In the wider view you can pick out two separate fence lines at different elevations.",
-    "The fifth photograph gives a sense of the distance between the lower track and the higher roadside fence. In the final close-up, the posts change direction around the hillside. Follow the line of the mesh past the nearest post to see where the fence turns."
+    "The fifth photograph gives a sense of the distance between the lower track and the higher roadside fence. In the final close-up, the posts change direction around the hillside. Follow the line of the mesh past the nearest post to see where the fence turns.",
+    "For a school fencing estimate, identify each run by its location on the site plan. A school facilities team can label the walkway, the upper roadside section and the hillside bend individually. That makes it possible to review a change to one section without confusing it with the work on another level."
   ],
   "blogSlug": "burke-mountain-secondary-chain-link-field-notes",
-  "blogTitle": "How to map hillside fencing at Burke Mountain Secondary in Coquitlam",
+  "blogTitle": "What a school fencing contractor needs to quote a hillside site in Coquitlam",
   "servicePath": "/chain-link-fencing",
   "serviceLabel": "Chain-link fencing",
   "shareImage": "/project-photos/burke-mountain-secondary-share.jpg",
