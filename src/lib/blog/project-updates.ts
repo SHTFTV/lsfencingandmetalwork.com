@@ -4,11 +4,11 @@ import { ABBOTSFORD_FENCE, CHILLIWACK_HANDRAIL } from "../featured-projects";
 export const projectPosts: BlogPost[] = [
   {
   "slug": "abbotsford-four-foot-black-chain-link-field-notes",
-  "title": "How to get a chain-link fence quote in Abbotsford",
-  "description": "Plan a black chain-link fence quote in Abbotsford with a sample yard sketch, gate measurements, six photo angles and a checklist for comparing estimates.",
+  "title": "Abbotsford black chain-link fencing costs and backyard quotes",
+  "description": "Get an Abbotsford residential black chain-link fence quote. Compare installation on rock and slopes, height options, privacy slats and gate costs.",
   "cityName": "Abbotsford",
   "date": "2026-12-17",
-  "readMinutes": 11,
+  "readMinutes": 13,
   "tags": [
     "Chain Link",
     "Project Updates",
@@ -18,6 +18,34 @@ export const projectPosts: BlogPost[] = [
   "ogImageAlt": "Black chain-link gate viewed across the lawn between hedges at an Abbotsford home",
   "ogImageCaption": "Four-foot black chain-link fence in Abbotsford — LS Fencing & Metal Work",
   "body": [
+    {
+      "type": "h2",
+      "text": "Which part of your yard will change the price most?"
+    },
+    {
+      "type": "p",
+      "text": "Start with the section you expect to cost the most. For one Abbotsford homeowner that might be a rocky hillside with access through a narrow gate. For another it might be the short section across the driveway with a wide opening. Ask your residential chain-link fencing contractor to price that stretch separately. You will have a number you can use if you decide to change the layout."
+    },
+    {
+      "type": "h2",
+      "text": "Get a price for the ground you have"
+    },
+    {
+      "type": "p",
+      "text": "Mark level lawn, sloping ground and any exposed rock on the sketch. For example, if only the final stretch climbs a rocky bank, show where the climb begins. Ask what the contractor expects to do differently there and whether extra equipment or labour is included. If rock below the surface is uncertain, ask how additional work would be charged and approved."
+    },
+    {
+      "type": "h2",
+      "text": "What would a taller fence or privacy slats add?"
+    },
+    {
+      "type": "p",
+      "text": "Ask for your preferred height in open black mesh as the starting price. Keep the length and gate locations the same for a second height option. Then ask for the installed price of privacy slats only where you want screening. That gives you three decisions you can make independently."
+    },
+    {
+      "type": "p",
+      "text": "The four-foot fence pictured here is open mesh. A homeowner with a different yard might want a taller fence or slats along a patio. Check the proposed height with the City for the specific location and ask the installer to assess any exposed section before choosing screening."
+    },
     {
       "type": "h2",
       "text": "What should you send for an Abbotsford chain-link fence quote?"
@@ -274,13 +302,18 @@ export const projectPosts: BlogPost[] = [
     },
     {
       "to": "/abbotsford-chain-link-fence-contractor",
-      "label": "Abbotsford chain-link fencing services"
+      "label": "Abbotsford residential black chain-link fencing contractor and pricing guide"
     }
   ],
   "externalLinks": [
     {
       "to": "https://www.abbotsford.ca/city-services/mapping-data-analytics/webmap",
       "label": "City of Abbotsford — WebMap property and zoning information",
+      "external": true
+    },
+    {
+      "to": "https://www.abbotsford.ca/sites/default/files/2021-02/Fences%20in%20Residential%20Areas%20FAQ.pdf",
+      "label": "City of Abbotsford residential fence heights and locations",
       "external": true
     }
   ]

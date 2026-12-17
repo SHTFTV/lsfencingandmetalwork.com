@@ -124,7 +124,7 @@ export const CHILLIWACK_HANDRAIL: FeaturedProject = {
 const decemberProjects: FeaturedProject[] = [
   {
   "slug": "abbotsford-four-foot-black-chain-link",
-  "title": "Four-foot black chain-link fence in Abbotsford",
+  "title": "Four-foot residential black chain-link fencing in Abbotsford",
   "location": "Abbotsford, BC",
   "category": "Chain Link",
   "description": "Four photos of a four-foot black chain-link fence at an Abbotsford home show the backyard gate, the lawn and the long stretch of fencing beside the hedge.",
@@ -135,7 +135,7 @@ const decemberProjects: FeaturedProject[] = [
     "The four photographs below show the gate from the lawn, the space between the fence and the hedge, a look back toward the wood fence and the long side of the yard. Four feet describes the height of the fencing. The gate opening would need its own measurement."
   ],
   "blogSlug": "abbotsford-four-foot-black-chain-link-field-notes",
-  "blogTitle": "How to get a chain-link fence quote in Abbotsford",
+  "blogTitle": "Abbotsford black chain-link fencing costs and backyard quotes",
   "servicePath": "/chain-link-fencing",
   "serviceLabel": "Chain-link fencing",
   "shareImage": "/project-photos/abbotsford-four-foot-share.jpg",
