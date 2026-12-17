@@ -188,7 +188,7 @@ const decemberProjects: FeaturedProject[] = [
     "For a school fencing estimate, identify each run by its location on the site plan. A school facilities team can label the walkway, the upper roadside section and the hillside bend individually. That makes it possible to review a change to one section without confusing it with the work on another level."
   ],
   "blogSlug": "burke-mountain-secondary-chain-link-field-notes",
-  "blogTitle": "What a school fencing contractor needs to quote a hillside site in Coquitlam",
+  "blogTitle": "School fencing tenders in BC • A Coquitlam contractor’s guide",
   "servicePath": "/chain-link-fencing",
   "serviceLabel": "Chain-link fencing",
   "shareImage": "/project-photos/burke-mountain-secondary-share.jpg",

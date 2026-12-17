@@ -1,4 +1,5 @@
-import study from "@/lib/abbotsford-case.json";
+import burke from "@/lib/burke-case.json";
+import residential from "@/lib/abbotsford-case.json";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { CtaStrip, PageHero, PageShell } from "@/components/PageShell";
 import { ProjectShowcase } from "@/components/ProjectShowcase";
@@ -14,6 +15,7 @@ export const Route = createFileRoute("/projects/$slug")({
   head: ({ loaderData: project }) => {
     if (!project)
       return { meta: [{ title: "Project not found" }, { name: "robots", content: "noindex" }] };
+    const study = project.slug === burke.slug ? burke : residential;
     const url = absoluteUrl(`/projects/${project.slug}`);
     const image = absoluteUrl(project.shareImage);
     return {
@@ -50,6 +52,7 @@ export const Route = createFileRoute("/projects/$slug")({
 function ProjectPage() {
   const project = Route.useLoaderData();
 
+    const study = project.slug === burke.slug ? burke : residential;
   return (
     <PageShell>
       <PageHero eyebrow={project.location} title={project.title} intro={project.description} />
@@ -73,7 +76,7 @@ function ProjectPage() {
           surface={project.slug}
         />
         {project.slug === study.slug && <article className="max-w-3xl space-y-5 leading-relaxed">
-          <p className="text-sm text-muted-foreground">Project notes and photography by LS Fencing &amp; Metal Work · December 17, 2026 · Abbotsford, BC</p>
+          <p className="text-sm text-muted-foreground">Project notes and photography by LS Fencing &amp; Metal Work · December 17, 2026 · {project.location}</p>
           <nav aria-label="In this project" className="grid gap-2 border-y border-border py-5">
             {study.blocks.map((b,i)=>b.type==="h2" && <a key={i} className="underline underline-offset-4" href={"#view-"+i}>{b.text}</a>)}
             <a href="#questions" className="underline">Project questions</a>
@@ -81,7 +84,11 @@ function ProjectPage() {
           {study.blocks.map((b,i)=>b.type==="h2" ? <h2 id={"view-"+i} key={i} className="scroll-mt-32 pt-6 font-display text-3xl">{b.text}</h2> : b.type==="h3" ? <h3 key={i} className="pt-4 text-xl font-bold">{b.text}</h3> : <p key={i}>{b.text}</p>)}
           <h2 id="questions" className="scroll-mt-32 font-display text-3xl">Project questions</h2>
           {study.faq.map(({q,a})=><div key={q}><h3 className="text-lg font-bold">{q}</h3><p>{a}</p></div>)}
-          <p><a className="underline" href="/abbotsford-chain-link-fence-contractor">Explore Abbotsford fencing services</a></p>
+          {project.slug === burke.slug ? <div className="grid gap-3">
+            <a className="underline" href="https://www.sd43.bc.ca/burkemountain">School District 43 • Burke Mountain Secondary School</a>
+            <a className="underline" href="/commercial-chain-link-fencing">Commercial chain-link fencing services</a>
+            <a className="underline" href="/contact">Invite LS Fencing to quote your school project</a>
+          </div> : <p><a className="underline" href="/abbotsford-chain-link-fence-contractor">Explore Abbotsford fencing services</a></p>}
         </article>}
         <div className="flex flex-wrap gap-x-6 gap-y-3 border-t border-border pt-6 text-sm">
           <Link

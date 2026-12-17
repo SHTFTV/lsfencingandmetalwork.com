@@ -287,11 +287,11 @@ export const projectPosts: BlogPost[] = [
 },
 {
   "slug": "burke-mountain-secondary-chain-link-field-notes",
-  "title": "What a school fencing contractor needs to quote a hillside site in Coquitlam",
-  "description": "Planning a school fencing project in Coquitlam? See how to label fence runs, elevations and access for an estimate using photos from Burke Mountain Secondary.",
+  "title": "School fencing tenders in BC • A Coquitlam contractor’s guide",
+  "description": "Prepare a school fencing tender in BC with a sample subcontract invitation, a gate quantity example and bid review notes from the Coquitlam hillside setting.",
   "cityName": "Coquitlam",
   "date": "2026-12-17",
-  "readMinutes": 3,
+  "readMinutes": 11,
   "tags": [
     "School Fencing",
     "Chain Link",
@@ -365,12 +365,191 @@ export const projectPosts: BlogPost[] = [
     {
       "type": "p",
       "text": "When comparing bids for a school or other public facility, check each price against the same drawing revision. Ask where one contractor’s scope ends and another’s begins, especially beside concrete edges. If a detail is missing, flag the drawing number and request clarification before comparing totals."
+    },
+    {
+      "type": "h2",
+      "text": "How to prepare a school fencing tender in British Columbia"
+    },
+    {
+      "type": "p",
+      "text": "Start with the decision the buyer needs to make. If the question is whether a proposed fence will fit a preliminary budget, ask for a budget estimate and list the design decisions still open. If the buyer is ready to solicit bids, identify the documents and pricing form that each respondent should use. The wording matters because the two requests invite very different kinds of answers."
+    },
+    {
+      "type": "p",
+      "text": "A general contractor collecting subcontract prices has a third deadline to manage. The fencing price may be needed well before the owner closes the main competition. Put the subcontract return time and time zone in the invitation. If you also show the owner’s closing time, label it separately. Include the person or channel authorized to receive questions at each stage."
+    },
+    {
+      "type": "p",
+      "text": "The example below uses a hypothetical school improvement in the Lower Mainland. The names, quantities and price breakdown illustrate how to prepare a request. They describe no contract or bid at Burke Mountain Secondary."
+    },
+    {
+      "type": "h2",
+      "text": "A worked example with two runs and one opening"
+    },
+    {
+      "type": "p",
+      "text": "Imagine a campus plan showing 86 metres along a walkway and another 54 metres on an upper boundary. A three-metre opening is drawn inside the 86-metre dimension. One estimator reads the two lengths as 140 metres of fixed fence plus a gate. Another deducts the opening and carries 137 metres of fixed fence plus a gate. Both used the same plan."
+    },
+    {
+      "type": "p",
+      "text": "Resolve the measurement convention in the pricing instructions. In this example, the walkway line would show 83 metres of fixed fencing, with the three-metre opening identified separately. The upper boundary would show 54 metres. State how the gate assembly, end posts and any shared components are to be counted. The final breakdown should follow the actual contract documents."
+    },
+    {
+      "type": "p",
+      "text": "Now suppose the upper boundary is an option that may be deferred. Ask for a base price for the walkway and gate, followed by a separate price for the upper boundary if awarded at the same time. If the buyer wants to know the cost of returning next year, request that scenario explicitly. A single optional price leaves the timing open to interpretation."
+    },
+    {
+      "type": "h2",
+      "text": "Give each trade a clear starting and finishing point"
+    },
+    {
+      "type": "p",
+      "text": "A common gap in a fence package appears where the proposed work meets a surface another contractor will provide. A plan can show the correct alignment and still leave both bidders expecting somebody else to prepare the area. Put the question in writing while there is time for the responsible party to answer."
+    },
+    {
+      "type": "p",
+      "text": "For each affected section, ask who will establish the line, supply the underlying work, confirm readiness and restore disturbed finishes. Include removal and disposal of existing materials where relevant. If the project team has issued a detail for a connection, give the sheet number and revision. Refer design questions to the designated consultant through the tender process."
+    },
+    {
+      "type": "p",
+      "text": "One practical check is to read the civil scope and the fencing scope side by side. Highlight each task that appears in both. Then circle any prerequisite described in one document that no trade has been assigned. Send the unresolved list to the person coordinating the package. This short exercise can reveal a missing item before it becomes a disagreement about price."
+    },
+    {
+      "type": "h2",
+      "text": "Give bidders the same information about school operations"
+    },
+    {
+      "type": "p",
+      "text": "A school calendar can affect the price even when the design stays the same. For an occupied campus, identify the times when deliveries can enter, the places designated for storage and the dates when a particular area must be available again. If access is subject to confirmation, say who will confirm it and when."
+    },
+    {
+      "type": "p",
+      "text": "Consider a walkway that must be returned to use after each work period. Ask the project team to describe the condition expected at handback and identify who will inspect it. If temporary separation or an alternate route is part of the design, include the documents showing who provides, maintains and removes it. Bidders can then allow for the same work."
+    },
+    {
+      "type": "p",
+      "text": "For a site meeting, tell prospective respondents how to register and where to find the attendance rules. Decide in advance how questions from the walk will reach the designated contact. A useful site note connects an observation to a drawing number and asks for a specific clarification that can be shared through the authorized channel."
+    },
+    {
+      "type": "h2",
+      "text": "Track revisions through the closing date"
+    },
+    {
+      "type": "p",
+      "text": "Set up a document register with the file name, drawing number, revision, issue date and the fence runs affected. Include the pricing form. A revised spreadsheet can change the structure of the bid even when the drawings stay the same. Give the person preparing the final submission a copy of the register."
+    },
+    {
+      "type": "p",
+      "text": "Suppose an updated landscape drawing moves the upper run while a revised specification changes the finish on both levels. Enter the two changes separately. Ask the estimator to confirm which quantities changed and the supplier to confirm which materials were repriced. The reviewer can then check the result without retracing every step of the estimate."
+    },
+    {
+      "type": "p",
+      "text": "British Columbia’s BC Bid supplier guide explains how suppliers respond to opportunities on that platform. The City of Coquitlam also publishes a page for its own bid opportunities. Use the issuing organization’s notice to find the correct channel for a particular competition. A school’s location inside a municipality does not identify the buyer or the portal."
+    },
+    {
+      "type": "p",
+      "text": "Before sending anything, review the current closing information, required forms and instructions for acknowledging changes. Keep a record of the submission confirmation where the system provides one. A draft saved by an estimator and a response received by a buyer are different events. Assign someone to verify the latter."
+    },
+    {
+      "type": "h2",
+      "text": "How to compare prices without losing the scope"
+    },
+    {
+      "type": "p",
+      "text": "Use the evaluation process stated in the solicitation. For an internal estimate review, a simple worksheet can help the reviewer locate the evidence behind each figure. Put the requested work down the left side and record where each response addresses it. Keep the bidder’s words beside any line that needs interpretation."
+    },
+    {
+      "type": "p",
+      "text": "For the example above, the rows might cover walkway fencing, the opening, the upper option, removal, access arrangements and restoration. Mark an item as included only when the response supports that reading. A blank space might mean a cost is carried elsewhere. Keep it visible until the permitted review process resolves the question."
+    },
+    {
+      "type": "p",
+      "text": "Imagine two subcontract quotes arriving with the same total. One includes a return visit for the upper level. The other assumes the whole site will be ready at once. If the construction schedule calls for separate visits, the totals represent different work. A note beside the relevant line is more useful than a general comment that one price seems low."
+    },
+    {
+      "type": "p",
+      "text": "Keep the original submissions intact. Record any authorized clarifications with their dates and reference numbers. If the procurement limits communication after closing, follow those instructions and refer uncertainties to the buyer’s procurement lead. This example is a way to organize information and does not change the published evaluation criteria."
+    },
+    {
+      "type": "h2",
+      "text": "Sample invitation for a fencing subcontract estimate"
+    },
+    {
+      "type": "p",
+      "text": "“We are preparing a price for a school improvement in Coquitlam. Please review the enclosed fence schedule and the marked walkway and upper boundary drawings. Return a base price for the walkway and gate, with the upper boundary as a separately identified option. The pricing form gives the measurement convention for the opening.”"
+    },
+    {
+      "type": "p",
+      "text": "“Please identify the drawing revisions used, any items you understand another trade will supply and the access assumptions behind your price. The proposed sequence is shown on the site logistics plan. Send questions through the contact identified in the invitation before the stated question deadline.”"
+    },
+    {
+      "type": "p",
+      "text": "Complete that draft with the project identifier, exact closing date, time zone, required delivery method and links to the current documents. Use it for a subcontract enquiry where permitted. For an advertised public opportunity, the buyer’s own instructions and forms govern the submission."
+    },
+    {
+      "type": "h2",
+      "text": "After award, carry the estimate into the field"
+    },
+    {
+      "type": "p",
+      "text": "The people installing the fence may never have seen the exchange that resolved a question during bidding. Give the site lead the accepted scope, current drawing register and approved clarifications. Identify any option that remains unawarded so it cannot be confused with work authorized to proceed."
+    },
+    {
+      "type": "p",
+      "text": "At the first coordination meeting, walk through the run names in the same order used on the pricing form. Confirm who will report readiness at each location, where the latest revisions can be found and who can authorize changes. A consistent name for each run makes later photos, progress claims and handover records easier to reconcile."
     }
   ],
   "internalLinks": [
     {
       "to": "/projects/burke-mountain-secondary-chain-link",
       "label": "See the six Burke Mountain Secondary photographs"
+    },
+    {
+      "to": "/contact",
+      "label": "Invite LS Fencing to quote a school or public works package"
+    },
+    {
+      "to": "/commercial-chain-link-fencing",
+      "label": "Commercial chain-link services"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the City of Coquitlam the buyer for every school project in Coquitlam?",
+      "a": "No. Read the notice to identify the issuing organization and its procurement contact. A municipality, a school district and a general contractor may each issue different requests for work in the same community."
+    },
+    {
+      "q": "What information should accompany a government fencing enquiry?",
+      "a": "Provide the opportunity number, issuing organization, submission instructions, current documents, deadlines and permitted question channel. Identify any mandatory meeting or qualifications exactly as they appear in the solicitation. Include the pricing form and the location of future revisions."
+    },
+    {
+      "q": "Can a contractor use these school photos as proof of a government award?",
+      "a": "The pictures show fencing at a school site. To verify a contractual relationship, request the relevant records and any authorized references. The photographs alone cannot establish whether the installer contracted directly with a public body or worked under another contractor."
+    },
+    {
+      "q": "How should a bidder handle a missing dimension?",
+      "a": "Identify the drawing and location, explain which quantity depends on the missing information and ask through the designated channel before the question deadline. Follow the buyer’s instructions for handling unresolved items. Avoid introducing an unrequested alternative into the base price."
+    },
+    {
+      "q": "What should I send LS Fencing for a subcontract quotation?",
+      "a": "Use the contact link below to identify the project and the invitation process. Include the quote return time, access to the current drawing set and the list of sections to price. For a restricted tender, use the authorized distribution method for confidential documents."
+    }
+  ],
+  "externalLinks": [
+    {
+      "to": "https://www2.gov.bc.ca/assets/gov/bc-procurement-resources/bc-bid-guides/pdf-guides/supplier_guide_responding.pdf",
+      "label": "Province of British Columbia • BC Bid supplier guide",
+      "external": true
+    },
+    {
+      "to": "https://www.coquitlam.ca/140/Bid-Opportunities",
+      "label": "City of Coquitlam • Municipal bid opportunities",
+      "external": true
+    },
+    {
+      "to": "https://www.sd43.bc.ca/burkemountain",
+      "label": "School District 43 • School information",
+      "external": true
     }
   ]
 }
