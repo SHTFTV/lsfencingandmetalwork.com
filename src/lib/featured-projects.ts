@@ -123,56 +123,57 @@ export const CHILLIWACK_HANDRAIL: FeaturedProject = {
 
 const decemberProjects: FeaturedProject[] = [
   {
-    "slug": "abbotsford-four-foot-black-chain-link",
-    "title": "Four-foot black chain-link fence in Abbotsford",
-    "location": "Abbotsford, BC",
-    "category": "Chain Link",
-    "description": "A four-foot black chain-link fence follows the hedge and wraps around a paved corner of this Abbotsford backyard. Four new photographs show the same residential installation from the lawn and along the fence line.",
-    "detailHeading": "Where the line turns",
-    "details": [
-      "Look at the strip of grass between the paving and the bottom of the mesh. The fence changes direction in short sections around the outside of the curve. From across the lawn you can see how those sections meet the longer run beside the hedge.",
-      "The view down the side of the yard shows a different detail. The black top rail stays visible against the greenery while the open mesh lets the hedge remain the backdrop. The wooden fence at the far end provides a solid screen on that side."
-    ],
-    "blogSlug": "abbotsford-four-foot-black-chain-link-field-notes",
-    "blogTitle": "What helps an estimator understand a curved yard?",
-    "servicePath": "/chain-link-fencing",
-    "serviceLabel": "Chain-link fencing",
-    "shareImage": "/project-photos/abbotsford-four-foot-share.jpg",
-    "photos": [
-      {
-        "title": "Across the lawn",
-        "alt": "Four-foot black mesh around a paved area between tall hedges in Abbotsford",
-        "category": "Chain Link",
-        "location": "Abbotsford, BC",
-        "src": "/project-photos/abbotsford-four-foot-5080.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "At the bend",
-        "alt": "Short fence sections follow a curved concrete edge beside the hedge",
-        "category": "Chain Link",
-        "location": "Abbotsford, BC",
-        "src": "/project-photos/abbotsford-four-foot-5082.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "Looking toward the wood fence",
-        "alt": "Black chain link in front of a wood boundary fence and lattice",
-        "category": "Chain Link",
-        "location": "Abbotsford, BC",
-        "src": "/project-photos/abbotsford-four-foot-5083.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      },
-      {
-        "title": "Along the hedge",
-        "alt": "Long black top rail and mesh beside a dense green hedge",
-        "category": "Chain Link",
-        "location": "Abbotsford, BC",
-        "src": "/project-photos/abbotsford-four-foot-5084.jpg",
-        "outcome": "Photo: LS Fencing & Metal Work"
-      }
-    ]
-  },
+  "slug": "abbotsford-four-foot-black-chain-link",
+  "title": "Four-foot black chain-link fence in Abbotsford",
+  "location": "Abbotsford, BC",
+  "category": "Chain Link",
+  "description": "See how LS Fencing fitted four-foot black chain link and a gate along a curved wall and mature hedge in an Abbotsford backyard. Explore four site photos.",
+  "detailHeading": "How does a straight fence follow a curved backyard wall?",
+  "details": [
+    "Look at the top rail in the first photograph. From the hedge on the left it comes toward the camera, changes direction, crosses a gate and turns back toward the greenery on the right. The masonry edge below it makes a much smoother sweep. Those two lines tell the story of this four-foot black chain-link installation in Abbotsford, BC.",
+    "The fence follows the curve in a series of short, straight runs. Each change of direction brings the mesh back toward the line of the wall. In the middle of that sequence a rectangular gate gives access through the fence. Farther along the lawn the same black finish carries on beside a tall hedge, where the geometry is much simpler.",
+    "It is easy to miss the most interesting part of this yard from the lawn. At first glance the light grey strip looks like the outside edge of a patio. Walk around to the viewpoint in the third photograph and you can see the face of the wall and the lower ground beyond it. That second perspective changes how you read the entire installation."
+  ],
+  "blogSlug": "abbotsford-four-foot-black-chain-link-field-notes",
+  "blogTitle": "How to get a chain-link fence quote in Abbotsford",
+  "servicePath": "/chain-link-fencing",
+  "serviceLabel": "Chain-link fencing",
+  "shareImage": "/project-photos/abbotsford-four-foot-share.jpg",
+  "photos": [
+    {
+      "title": "Gate across the lawn",
+      "alt": "Four-foot black chain-link gate between short fence runs above a curved backyard wall in Abbotsford",
+      "category": "Chain Link",
+      "location": "Abbotsford, BC",
+      "src": "/project-photos/abbotsford-four-foot-5080.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "The curve beside the hedge",
+      "alt": "Black fence posts and short rail sections beside curved masonry caps and a hedge",
+      "category": "Chain Link",
+      "location": "Abbotsford, BC",
+      "src": "/project-photos/abbotsford-four-foot-5082.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "View from the opposite side",
+      "alt": "Exposed face of the curved backyard wall visible through the mesh below a timber fence",
+      "category": "Chain Link",
+      "location": "Abbotsford, BC",
+      "src": "/project-photos/abbotsford-four-foot-5083.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    },
+    {
+      "title": "Along the hedge",
+      "alt": "Long black top rail and mesh beside a dense green hedge",
+      "category": "Chain Link",
+      "location": "Abbotsford, BC",
+      "src": "/project-photos/abbotsford-four-foot-5084.jpg",
+      "outcome": "Photo: LS Fencing & Metal Work"
+    }
+  ]
+},
   {
     "slug": "burke-mountain-secondary-chain-link",
     "title": "Burke Mountain Secondary chain-link fencing",

@@ -3,89 +3,344 @@ import { ABBOTSFORD_FENCE, CHILLIWACK_HANDRAIL } from "../featured-projects";
 
 export const projectPosts: BlogPost[] = [
   {
-    "slug": "abbotsford-four-foot-black-chain-link-field-notes",
-    "title": "What helps an estimator understand a curved yard?",
-    "description": "A four-foot black chain-link fence follows the hedge and wraps around a paved corner of this Abbotsford backyard. Four new photographs show the same residential installation from the lawn and along the fence line.",
-    "cityName": "Abbotsford",
-    "date": "2026-12-17",
-    "readMinutes": 2,
-    "tags": [
-      "Chain Link",
-      "Project Updates",
-      "Abbotsford"
-    ],
-    "ogImage": "/project-photos/abbotsford-four-foot-share.jpg",
-    "ogImageAlt": "Four-foot black mesh around a paved area between tall hedges in Abbotsford",
-    "ogImageCaption": "Four-foot black chain-link fence in Abbotsford — LS Fencing & Metal Work",
-    "body": [
-      {
-        "type": "p",
-        "text": "A four-foot black chain-link fence follows the hedge and wraps around a paved corner of this Abbotsford backyard. Four new photographs show the same residential installation from the lawn and along the fence line."
-      },
-      {
-        "type": "h2",
-        "text": "Where the line turns"
-      },
-      {
-        "type": "p",
-        "text": "Look at the strip of grass between the paving and the bottom of the mesh. The fence changes direction in short sections around the outside of the curve. From across the lawn you can see how those sections meet the longer run beside the hedge."
-      },
-      {
-        "type": "p",
-        "text": "The view down the side of the yard shows a different detail. The black top rail stays visible against the greenery while the open mesh lets the hedge remain the backdrop. The wooden fence at the far end provides a solid screen on that side."
-      },
-      {
-        "type": "h2",
-        "text": "P"
-      },
-      {
-        "type": "p",
-        "text": "h"
-      }
-    ]
-  },
-  {
-    "slug": "burke-mountain-secondary-chain-link-field-notes",
-    "title": "What should a project team include in a fencing enquiry?",
-    "description": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend.",
-    "cityName": "Coquitlam",
-    "date": "2026-12-17",
-    "readMinutes": 2,
-    "tags": [
-      "Chain Link",
-      "Project Updates",
-      "Coquitlam"
-    ],
-    "ogImage": "/project-photos/burke-mountain-secondary-share.jpg",
-    "ogImageAlt": "Black chain link beside a paved path with a rock cut opposite",
-    "ogImageCaption": "Burke Mountain Secondary chain-link fencing — LS Fencing & Metal Work",
-    "body": [
-      {
-        "type": "p",
-        "text": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend."
-      },
-      {
-        "type": "h2",
-        "text": "Two views of the same change in grade"
-      },
-      {
-        "type": "p",
-        "text": "From the path, the top rail appears as a long line against the hillside. Viewed from below, the height of the exposed wall becomes clear. The photographs show why a single view from the upper path tells only part of the story."
-      },
-      {
-        "type": "p",
-        "text": "At the curved section, the mesh follows successive posts around the bend. Looking back in the opposite direction shows the corridor between the rock face and the fence. These are construction-stage photographs of the fencing work."
-      },
-      {
-        "type": "h2",
-        "text": "S"
-      },
-      {
-        "type": "p",
-        "text": "e"
-      }
-    ]
-  }
+  "slug": "abbotsford-four-foot-black-chain-link-field-notes",
+  "title": "How to get a chain-link fence quote in Abbotsford",
+  "description": "Plan a black chain-link fence quote in Abbotsford with a sample yard sketch, gate measurements, six photo angles and a checklist for comparing estimates.",
+  "cityName": "Abbotsford",
+  "date": "2026-12-17",
+  "readMinutes": 11,
+  "tags": [
+    "Chain Link",
+    "Project Updates",
+    "Abbotsford"
+  ],
+  "ogImage": "/project-photos/abbotsford-four-foot-share.jpg",
+  "ogImageAlt": "Four-foot black chain-link gate between short fence runs above a curved backyard wall in Abbotsford",
+  "ogImageCaption": "Four-foot black chain-link fence in Abbotsford — LS Fencing & Metal Work",
+  "body": [
+    {
+      "type": "h2",
+      "text": "What should you send for an Abbotsford chain-link fence quote?"
+    },
+    {
+      "type": "p",
+      "text": "Send a rough sketch of the fence route, the approximate length of each straight section, a separate description of every gate and a few photographs taken from opposite directions. Include the height and colour you want. If the route passes a wall, turns around a landscaped corner or squeezes behind a hedge, mark where that happens on the sketch."
+    },
+    {
+      "type": "p",
+      "text": "The most useful sentence in a request can be surprisingly ordinary. “I need to get the green bin around the corner without moving the patio chairs” tells an estimator where to look for a conflict. “Please price 80 feet of fence” leaves that part of the job invisible."
+    },
+    {
+      "type": "p",
+      "text": "This guide uses LS Fencing & Metal Work’s four-foot black chain-link project in Abbotsford as a visual reference. The sample dimensions and messages below are examples for planning a different yard. We have kept the photographed property’s measurements, other than the confirmed fence height, out of the example."
+    },
+    {
+      "type": "h2",
+      "text": "Start with a drawing somebody else can read"
+    },
+    {
+      "type": "p",
+      "text": "Take a sheet of paper and put the house at the bottom. Draw the garage, the back steps and one feature you can recognize from almost anywhere in the yard. A shed works well. So does the corner of an existing wood fence. Write the street side on the drawing so the reader knows which way you are facing."
+    },
+    {
+      "type": "p",
+      "text": "Now draw the proposed route with a solid line. Use a broken line for any fence you expect to remove. If a section of existing fencing is staying, write “keep” directly beside it. This simple distinction prevents a surprisingly common misunderstanding. A photograph of an old fence makes it obvious that something is there, but gives no clue whether you want it included in the work."
+    },
+    {
+      "type": "p",
+      "text": "Label the start A and the first turn B. Continue around the yard, giving each change of direction a letter. Add two marks for each gate opening. You now have a set of names you can use in a phone call. If the estimator asks about the section between B and C, you can both put a finger on the same place."
+    },
+    {
+      "type": "p",
+      "text": "For a shared discussion with another owner, send a copy of the drawing before asking for prices. Ask each person to mark what they think is being replaced. It is easier to clear up a disagreement about the return beside the shed while it is still a pencil line."
+    },
+    {
+      "type": "h2",
+      "text": "Measure the route in parts"
+    },
+    {
+      "type": "p",
+      "text": "An early estimate benefits from lengths that can be checked independently. Record the straight piece beside the house, the stretch along the hedge and the return at the rear separately. Use the same unit throughout. Put “approximately” beside anything you have paced out and leave a question mark beside any section you cannot reach."
+    },
+    {
+      "type": "p",
+      "text": "On a curved stretch, record how you arrived at your number. A distance taken directly from one end to the other describes the shortcut across the bend. A measurement that follows the edge describes a longer route. An estimator reading a single figure has no way to tell which you used."
+    },
+    {
+      "type": "p",
+      "text": "A useful set of notes might say, “About 18 feet along the garden border from the corner of the shed to the end of the hedge. The route bows out toward the lawn. Photo B shows both ends.” That gives the reader enough information to flag the turn for a closer look without suggesting that you have already designed the post layout."
+    },
+    {
+      "type": "p",
+      "text": "If a wall interrupts your route, mark where it begins and ends. Add the side from which you took your measurements. A person measuring from the lawn and a person working from a drawing of the lower level may be using different reference points. Keep those notes with the sketch so somebody reviewing the job later can retrace your thinking."
+    },
+    {
+      "type": "h2",
+      "text": "A worked example with one gate and three runs"
+    },
+    {
+      "type": "p",
+      "text": "Imagine a homeowner in Abbotsford replacing a short stretch beside a garage and adding new fencing around the back. They walk the proposed route and record three approximate distances. Section A to B is 24 feet. B to C is 36 feet along the hedge. C to D is 20 feet across the back, including the space they want to leave for a gate."
+    },
+    {
+      "type": "p",
+      "text": "The three sections add up to 80 feet of overall route. The owner has allowed four feet within the last section for the opening. On that preliminary sketch, the remaining length is 76 feet. Those figures describe the owner’s idea of the layout. The installer will still have to confirm what space the gate posts, fittings and actual opening require."
+    },
+    {
+      "type": "p",
+      "text": "Now change one line in the request. Suppose the owner writes “80 feet of fencing plus a four-foot gate.” A reader could reasonably picture an 84-foot route. The difference comes from a single word. Put “gate included in overall length” or “gate additional to listed lengths” beside the total so the reader can check the arithmetic."
+    },
+    {
+      "type": "p",
+      "text": "There is another four-foot measurement in this example. It is the requested height of the fence. Give height and opening width their own lines. A note that reads “four-foot black chain link with one gate” leaves the size of the opening entirely up to the reader."
+    },
+    {
+      "type": "p",
+      "text": "When prices come back, compare each proposal against the same three letters and the same gate allowance. If an estimator has changed a length after visiting, ask where the difference occurred. You may learn that the turn behind the garage needs a short return that was missing from the original sketch."
+    },
+    {
+      "type": "h2",
+      "text": "Describe the opening by what has to pass through it"
+    },
+    {
+      "type": "p",
+      "text": "Make a list of the widest things you move through the yard. Consider the handles on a wheelbarrow, the outer edge of a mower deck, a bicycle with bags attached or the rolling bin that comes out once a week. Measure the widest point of the item as you actually move it."
+    },
+    {
+      "type": "p",
+      "text": "Then think about your approach. A straight trip down a clear path is different from turning between a garage wall and a hedge. Even if an item fits through the opening in a straight line, you might need extra room to turn it before the wheels reach the gate."
+    },
+    {
+      "type": "p",
+      "text": "Ask the estimator to state the clear passage available when the gate is open. If the proposal gives only a nominal gate size, ask how that translates into usable room between the parts that project into the opening. This is particularly helpful if a particular piece of equipment determines whether the layout will work for you."
+    },
+    {
+      "type": "p",
+      "text": "Draw an arc showing where you would prefer the gate to swing. Mark anything in that space, including a raised bed, a step or the edge of a sloping driveway. If you could live with either swing direction, say so. It gives the installer another option to discuss when they see the ground."
+    },
+    {
+      "type": "h2",
+      "text": "Take six photographs that answer different questions"
+    },
+    {
+      "type": "h3",
+      "text": "First and second views — the full route"
+    },
+    {
+      "type": "p",
+      "text": "Take the first picture from the point you marked A. Include the house or another landmark and as much of the proposed line as you can. Turn around at the far end and take the second picture looking back. Give both files short names that match your sketch."
+    },
+    {
+      "type": "p",
+      "text": "On the LS Fencing project, looking back across the yard reveals the face of a wall that is hard to read from above. In your yard the missing detail might be an overhanging branch or an old concrete strip behind a planter. The second angle gives the estimator a chance to spot it."
+    },
+    {
+      "type": "h3",
+      "text": "Third and fourth views — the opening"
+    },
+    {
+      "type": "p",
+      "text": "Stand where you would normally approach the gate. Keep the path, the nearest corner and enough of the ground in frame to show the approach. For the fourth image, stand off to the side so the reader can see what occupies the proposed swing area."
+    },
+    {
+      "type": "p",
+      "text": "If you already have a gate you find awkward, include it in one of those shots. Explain the specific problem in the caption. “The bin catches on this post when I turn left” is a clearer brief than “replace gate with something better.”"
+    },
+    {
+      "type": "h3",
+      "text": "Fifth and sixth views — the awkward areas"
+    },
+    {
+      "type": "p",
+      "text": "Use the remaining two photographs for whatever makes your yard different. One might show a hedge beside an existing border. The other might show where an old wood panel meets the proposed black chain link. Add a note about which parts you want to keep."
+    },
+    {
+      "type": "p",
+      "text": "Send a wide view before any close detail. A close photograph of a post base may be sharp enough to show individual fasteners while leaving the reader unsure which post they are looking at. The letters on your sketch solve that problem if you include them in the file name."
+    },
+    {
+      "type": "h2",
+      "text": "Check the address and the information behind your sketch"
+    },
+    {
+      "type": "p",
+      "text": "The City of Abbotsford’s WebMap is a useful place to look up a property and review information such as zoning, land use and lot area. If you are sending an enquiry about a corner property or a yard with more than one street frontage, identify which side you mean using the street names."
+    },
+    {
+      "type": "p",
+      "text": "Keep a distinction between the line you would like to build and the information you have about the property boundary. A hedge can be a helpful landmark without establishing where the boundary sits. Label a line “proposed” if its position still needs confirmation. Tell the contractor if you have a survey plan available for review."
+    },
+    {
+      "type": "p",
+      "text": "Questions about which rules apply to an individual address belong with the City. When you contact staff, include the proposed height, the location of the run and a short description of any nearby wall. Keep the reply with the drawing and give both to the person preparing your estimate."
+    },
+    {
+      "type": "p",
+      "text": "The same habit helps with less visible features. Mark known irrigation, garden lighting and previous landscaping work. Where your information is incomplete, say what is missing. Ask who will arrange the necessary site checks before the work begins and where the answers will be recorded."
+    },
+    {
+      "type": "h2",
+      "text": "Compare the work included in each estimate"
+    },
+    {
+      "type": "p",
+      "text": "Put each quotation beside your sketch. Start by highlighting every length the contractor has included. Use a second colour for gates and a third for removal or restoration. A blank area on your drawing is a good reason to ask a follow-up question."
+    },
+    {
+      "type": "p",
+      "text": "Read the material descriptions together. When one proposal says “black chain link,” check which components the colour applies to. Ask about the mesh, framework, posts, rails, fittings and gate hardware. The appearance of a finished run depends on more than the colour of the wire."
+    },
+    {
+      "type": "p",
+      "text": "Next, check the scope around the old fence. One contractor may have included hauling away the panels while another expects them to be stacked on site. Ask what happens to existing posts and bases, who is responsible for protecting nearby landscaping and what condition the work area will be left in."
+    },
+    {
+      "type": "p",
+      "text": "Look for any item described as an allowance. What quantity does it cover? What event would change it? Ask how the contractor will communicate a change in price if conditions turn out differently. A short written explanation makes it much easier to compare two estimates that use different language."
+    },
+    {
+      "type": "p",
+      "text": "Finally, compare dates and access. If the only route into the yard is through a neighbour’s driveway or a garage that is normally locked, raise that before agreeing on a start date. Include any days when the access route will be unavailable. An installation plan is only useful if the crew can reach the work."
+    },
+    {
+      "type": "h2",
+      "text": "A sample enquiry you can adapt"
+    },
+    {
+      "type": "p",
+      "text": "“We are in Abbotsford and would like a four-foot black chain-link fence around part of our backyard. Our sketch shows an overall route of about 80 feet, including the proposed gate opening. The first 24 feet replace an old wood fence. Please list removal and disposal separately.”"
+    },
+    {
+      "type": "p",
+      "text": "“The middle run follows a mature hedge. The back section turns near a low garden wall. We like the open mesh on your four-foot Abbotsford project and would like the estimate to describe the finish on the posts and rails as well. We have attached six photographs labelled to match the sketch.”"
+    },
+    {
+      "type": "p",
+      "text": "“We take a rolling bin through the gate and have to turn beside the garage. Please confirm what clear opening you recommend after seeing the approach. We can meet on site on weekday mornings. Let us know which dimensions or documents you would like before the visit.”"
+    },
+    {
+      "type": "p",
+      "text": "That is enough to start a useful conversation. Each paragraph covers a separate decision. The first defines the amount of work, the second identifies the appearance and site conditions, and the third describes how the opening needs to work for the people who live there."
+    },
+    {
+      "type": "h2",
+      "text": "What to keep after the site visit"
+    },
+    {
+      "type": "p",
+      "text": "Save the revised drawing with the date of the visit. If the gate moved, mark the new location and cross out the earlier version. Keep the latest estimate with that drawing and ask for any changes to materials or responsibilities in writing."
+    },
+    {
+      "type": "p",
+      "text": "Before you choose an option, try explaining the proposal to someone who missed the meeting. Can they find the start and finish, identify the section that stays, describe the gate and tell you who removes the old material? Any answer that relies on your memory is a useful detail to add to the record."
+    }
+  ],
+  "region": "Fraser Valley",
+  "keyTakeaways": [
+    "Give each run its own length and state whether the gate is included.",
+    "Separate the height of the fence from the clear width of the gate.",
+    "Mark walls, hedge access and removal work on the same sketch."
+  ],
+  "faq": [
+    {
+      "q": "What information should I send to an Abbotsford fence contractor?",
+      "a": "Send the location, height, finish, approximate length of each run, number of gates and a sketch with labelled site photos. Identify what stays and what needs removal."
+    },
+    {
+      "q": "Do I subtract the gate from the fence length?",
+      "a": "Report the overall route and mark whether it includes the gate. If an 80-foot route includes a four-foot opening, the preliminary balance is 76 feet. The installer confirms post and fitting allowances."
+    },
+    {
+      "q": "How do I measure a curved section?",
+      "a": "Describe whether your measurement follows the curve or crosses directly between the endpoints. Provide a wide photo and a view along the bend. Leave the final layout to the site visit."
+    },
+    {
+      "q": "Can I use the City of Abbotsford map to plan my enquiry?",
+      "a": "Use WebMap to look up zoning, land use and lot information. Identify any boundary uncertainty separately and ask the City about requirements for your particular address."
+    },
+    {
+      "q": "Why might two quotes for the same yard differ?",
+      "a": "Check whether both include removal, hauling, gate hardware, the same finish, access and restoration. Ask each contractor to identify allowances and exclusions against the same sketch."
+    },
+    {
+      "q": "What is the quickest way to clarify an estimate?",
+      "a": "Mark the section in question on your sketch and ask for a written answer tied to that section. Keep the revised drawing with the quote."
+    }
+  ],
+  "internalLinks": [
+    {
+      "to": "/projects/abbotsford-four-foot-black-chain-link",
+      "label": "Four-foot Abbotsford fence and gate photo study"
+    },
+    {
+      "to": "/abbotsford-chain-link-fence-contractor",
+      "label": "Abbotsford chain-link fencing services"
+    },
+    {
+      "to": "/projects/abbotsford-black-chain-link-fence",
+      "label": "Compare the six-foot Abbotsford installation"
+    }
+  ],
+  "externalLinks": [
+    {
+      "to": "https://www.abbotsford.ca/city-services/mapping-data-analytics/webmap",
+      "label": "City of Abbotsford — WebMap property and zoning information",
+      "external": true
+    }
+  ]
+},
+{
+  "slug": "burke-mountain-secondary-chain-link-field-notes",
+  "title": "What should a project team include in a fencing enquiry?",
+  "description": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend.",
+  "cityName": "Coquitlam",
+  "date": "2026-12-17",
+  "readMinutes": 2,
+  "tags": [
+    "Chain Link",
+    "Project Updates",
+    "Coquitlam"
+  ],
+  "ogImage": "/project-photos/burke-mountain-secondary-share.jpg",
+  "ogImageAlt": "Black chain link beside a paved path with a rock cut opposite",
+  "ogImageCaption": "Burke Mountain Secondary chain-link fencing — LS Fencing & Metal Work",
+  "body": [
+    {
+      "type": "p",
+      "text": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend."
+    },
+    {
+      "type": "h2",
+      "text": "Two views of the same change in grade"
+    },
+    {
+      "type": "p",
+      "text": "From the path, the top rail appears as a long line against the hillside. Viewed from below, the height of the exposed wall becomes clear. The photographs show why a single view from the upper path tells only part of the story."
+    },
+    {
+      "type": "p",
+      "text": "At the curved section, the mesh follows successive posts around the bend. Looking back in the opposite direction shows the corridor between the rock face and the fence. These are construction-stage photographs of the fencing work."
+    },
+    {
+      "type": "h2",
+      "text": "What should a project team include in a fencing enquiry?"
+    },
+    {
+      "type": "p",
+      "text": "Send the current site plan, wall details and photographs from accessible viewpoints. Identify changes of direction and sections beside paths or vehicle access. Use the drawings and project specifications for dimensions and attachment requirements."
+    },
+    {
+      "type": "p",
+      "text": "For a site like Burke Mountain Secondary, pair an upper path photograph with a lower view of the same section. Mark both camera positions on the plan. Include the drawing revision and identify which team is providing the wall details so that the estimator can follow up on the correct section."
+    }
+  ],
+  "internalLinks": [
+    {
+      "to": "/projects/burke-mountain-secondary-chain-link",
+      "label": "See the six Burke Mountain Secondary photographs"
+    }
+  ]
+}
 ,
   {
     slug: ABBOTSFORD_FENCE.blogSlug,

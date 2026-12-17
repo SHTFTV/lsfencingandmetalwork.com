@@ -1,3 +1,4 @@
+import study from "@/lib/abbotsford-case.json";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { CtaStrip, PageHero, PageShell } from "@/components/PageShell";
 import { ProjectShowcase } from "@/components/ProjectShowcase";
@@ -16,6 +17,16 @@ export const Route = createFileRoute("/projects/$slug")({
     const url = absoluteUrl(`/projects/${project.slug}`);
     const image = absoluteUrl(project.shareImage);
     return {
+      scripts: project.slug === study.slug ? [
+        { type: "application/ld+json", children: JSON.stringify({
+          "@context":"https://schema.org", "@graph":[
+            {"@type":"Article", headline:project.title, description:project.description, mainEntityOfPage:url,
+              author:{"@type":"Organization",name:"LS Fencing & Metal Work",url:absoluteUrl("/")},
+              datePublished:"2026-12-17", inLanguage:"en-CA", spatialCoverage:{"@type":"Place",name:project.location},
+              image:project.photos.map(photo=>({"@type":"ImageObject",contentUrl:absoluteUrl(photo.src),caption:photo.alt,creditText:"LS Fencing & Metal Work"}))},
+            {"@type":"FAQPage",mainEntity:study.faq.map(({q,a})=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}
+          ]})}
+      ] : [],
       meta: [
         { title: `${project.title} | LS Fencing & Metal Work` },
         { name: "description", content: project.description },
@@ -61,6 +72,17 @@ function ProjectPage() {
           subtitle="Photos supplied by LS Fencing & Metal Work. Select a photo to open the full view."
           surface={project.slug}
         />
+        {project.slug === study.slug && <article className="max-w-3xl space-y-5 leading-relaxed">
+          <p className="text-sm text-muted-foreground">Project notes and photography by LS Fencing &amp; Metal Work · December 17, 2026 · Abbotsford, BC</p>
+          <nav aria-label="In this project" className="grid gap-2 border-y border-border py-5">
+            {study.blocks.map((b,i)=>b.type==="h2" && <a key={i} className="underline underline-offset-4" href={"#view-"+i}>{b.text}</a>)}
+            <a href="#questions" className="underline">Project questions</a>
+          </nav>
+          {study.blocks.map((b,i)=>b.type==="h2" ? <h2 id={"view-"+i} key={i} className="scroll-mt-32 pt-6 font-display text-3xl">{b.text}</h2> : b.type==="h3" ? <h3 key={i} className="pt-4 text-xl font-bold">{b.text}</h3> : <p key={i}>{b.text}</p>)}
+          <h2 id="questions" className="scroll-mt-32 font-display text-3xl">Project questions</h2>
+          {study.faq.map(({q,a})=><div key={q}><h3 className="text-lg font-bold">{q}</h3><p>{a}</p></div>)}
+          <p><a className="underline" href="/projects/abbotsford-black-chain-link-fence">Compare the six-foot fence with slats</a> · <a className="underline" href="/abbotsford-chain-link-fence-contractor">Explore Abbotsford fencing services</a></p>
+        </article>}
         <div className="flex flex-wrap gap-x-6 gap-y-3 border-t border-border pt-6 text-sm">
           <Link
             to="/blog/$slug"
