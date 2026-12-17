@@ -497,6 +497,22 @@ export const projectPosts: BlogPost[] = [
     {
       "type": "p",
       "text": "At the first coordination meeting, walk through the run names in the same order used on the pricing form. Confirm who will report readiness at each location, where the latest revisions can be found and who can authorize changes. A consistent name for each run makes later photos, progress claims and handover records easier to reconcile."
+    },
+    {
+      "type": "h2",
+      "text": "A final check on the optional work"
+    },
+    {
+      "type": "p",
+      "text": "Return to the example of the 54-metre upper boundary. Suppose the owner accepts the walkway and gate this year and leaves the upper run for a future budget. The estimator has included delivery of all materials in the base figure. The superintendent expects the upper materials to arrive next year. What exactly did the owner buy?"
+    },
+    {
+      "type": "p",
+      "text": "Trace the option through the supplier quotation, the subcontract price and the proposed purchase order. Check whether the order includes material for the deferred section, who would store it and whether a second delivery is included. If the published process permits clarification, resolve the discrepancy before anyone relies on the delivery date."
+    },
+    {
+      "type": "p",
+      "text": "Write the outcome in the handover record using the same item number as the pricing form. When the facilities team reopens the file, it should be able to tell whether the next request is for supply and installation, installation of material already owned, or a completely new estimate."
     }
   ],
   "internalLinks": [
