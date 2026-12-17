@@ -282,7 +282,9 @@ function Post() {
             <Link to="/guides" className="inline-block ml-4 mt-4 underline">Browse all guides</Link>
           </div>
         </section>
-        <RelatedPosts currentSlug={post.slug} />
+        {post.slug !== "abbotsford-four-foot-black-chain-link-field-notes" &&
+          post.slug !== "burke-mountain-secondary-chain-link-field-notes" &&
+          <RelatedPosts currentSlug={post.slug} />}
       </article>
       
     </PageShell>
