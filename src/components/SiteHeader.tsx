@@ -18,11 +18,7 @@ export function SiteHeader() {
 
       <div className="container-industrial flex items-center justify-between gap-4 py-3">
         <Link to="/" className="flex items-center gap-3">
-          <img src={logo} alt="LS Fencing & Metal Work" width={44} height={44} className="h-11 w-11" />
-          <div className="leading-tight">
-            <div className="font-display text-lg uppercase tracking-wide">LS Fencing</div>
-            <div className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">& Metal Work</div>
-          </div>
+          <img src={logo} alt="LS Fencing & Metal Work" width={180} height={76} className="w-36 sm:w-44 h-auto object-contain" />
         </Link>
 
         <nav className="hidden xl:flex items-center gap-4 text-sm">

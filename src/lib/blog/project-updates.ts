@@ -3,6 +3,91 @@ import { ABBOTSFORD_FENCE, CHILLIWACK_HANDRAIL } from "../featured-projects";
 
 export const projectPosts: BlogPost[] = [
   {
+    "slug": "abbotsford-four-foot-black-chain-link-field-notes",
+    "title": "What helps an estimator understand a curved yard?",
+    "description": "A four-foot black chain-link fence follows the hedge and wraps around a paved corner of this Abbotsford backyard. Four new photographs show the same residential installation from the lawn and along the fence line.",
+    "cityName": "Abbotsford",
+    "date": "2026-12-17",
+    "readMinutes": 2,
+    "tags": [
+      "Chain Link",
+      "Project Updates",
+      "Abbotsford"
+    ],
+    "ogImage": "/project-photos/abbotsford-four-foot-share.jpg",
+    "ogImageAlt": "Four-foot black mesh around a paved area between tall hedges in Abbotsford",
+    "ogImageCaption": "Four-foot black chain-link fence in Abbotsford — LS Fencing & Metal Work",
+    "body": [
+      {
+        "type": "p",
+        "text": "A four-foot black chain-link fence follows the hedge and wraps around a paved corner of this Abbotsford backyard. Four new photographs show the same residential installation from the lawn and along the fence line."
+      },
+      {
+        "type": "h2",
+        "text": "Where the line turns"
+      },
+      {
+        "type": "p",
+        "text": "Look at the strip of grass between the paving and the bottom of the mesh. The fence changes direction in short sections around the outside of the curve. From across the lawn you can see how those sections meet the longer run beside the hedge."
+      },
+      {
+        "type": "p",
+        "text": "The view down the side of the yard shows a different detail. The black top rail stays visible against the greenery while the open mesh lets the hedge remain the backdrop. The wooden fence at the far end provides a solid screen on that side."
+      },
+      {
+        "type": "h2",
+        "text": "P"
+      },
+      {
+        "type": "p",
+        "text": "h"
+      }
+    ]
+  },
+  {
+    "slug": "burke-mountain-secondary-chain-link-field-notes",
+    "title": "What should a project team include in a fencing enquiry?",
+    "description": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend.",
+    "cityName": "Coquitlam",
+    "date": "2026-12-17",
+    "readMinutes": 2,
+    "tags": [
+      "Chain Link",
+      "Project Updates",
+      "Coquitlam"
+    ],
+    "ogImage": "/project-photos/burke-mountain-secondary-share.jpg",
+    "ogImageAlt": "Black chain link beside a paved path with a rock cut opposite",
+    "ogImageCaption": "Burke Mountain Secondary chain-link fencing — LS Fencing & Metal Work",
+    "body": [
+      {
+        "type": "p",
+        "text": "Six project photographs from Burke Mountain Secondary show black chain-link fencing beside a paved path, along elevated wall edges and around a hillside bend."
+      },
+      {
+        "type": "h2",
+        "text": "Two views of the same change in grade"
+      },
+      {
+        "type": "p",
+        "text": "From the path, the top rail appears as a long line against the hillside. Viewed from below, the height of the exposed wall becomes clear. The photographs show why a single view from the upper path tells only part of the story."
+      },
+      {
+        "type": "p",
+        "text": "At the curved section, the mesh follows successive posts around the bend. Looking back in the opposite direction shows the corridor between the rock face and the fence. These are construction-stage photographs of the fencing work."
+      },
+      {
+        "type": "h2",
+        "text": "S"
+      },
+      {
+        "type": "p",
+        "text": "e"
+      }
+    ]
+  }
+,
+  {
     slug: ABBOTSFORD_FENCE.blogSlug,
     title: "Abbotsford’s six-foot black chain-link fence uses open mesh and privacy slats",
     description:

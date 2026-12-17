@@ -246,8 +246,8 @@ function Home() {
               <img
                 src={officialLogo}
                 alt="LS Fencing & Metal Work"
-                width={512}
-                height={512}
+                width={900}
+                height={380}
                 className="relative h-[82%] max-h-40 w-auto max-w-[60%] object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]"
               />
               <button
